@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27T21:04:00+00:00",
+ "updated": "2026-11-30T14:28:00+00:00",
  "mode": "paper",
  "market_open": false,
  "halted": null,
@@ -27,14 +27,14 @@
     "PLTR",
     "COIN"
    ],
-   "symbol_count": 51,
-   "state": "charging",
+   "symbol_count": 50,
+   "state": "watching",
    "open_count": 0,
    "pending": [],
    "position": null,
-   "focus": "META",
-   "charge": 90,
-   "thought": "In play (1.2x volume). Short stop at 623.85, stop-loss 635.70.",
+   "focus": "AAPL",
+   "charge": 0,
+   "thought": "Waiting for the market.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -62,8 +62,8 @@
    "pending": [],
    "position": null,
    "focus": "SPY",
-   "charge": 51,
-   "thought": "Noise area 710.30 to 732.40. Next check on the half hour.",
+   "charge": 0,
+   "thought": "Waiting for the market.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -85,17 +85,16 @@
    "symbols": [
     "SPY",
     "QQQ",
-    "IWM",
-    "XP"
+    "IWM"
    ],
-   "symbol_count": 4,
+   "symbol_count": 3,
    "state": "watching",
    "open_count": 0,
    "pending": [],
    "position": null,
    "focus": "SPY",
    "charge": 0,
-   "thought": "Done for the day.",
+   "thought": "Waiting for the market.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -117,17 +116,16 @@
    "symbols": [
     "SPY",
     "QQQ",
-    "IWM",
-    "XP"
+    "IWM"
    ],
-   "symbol_count": 4,
+   "symbol_count": 3,
    "state": "watching",
    "open_count": 0,
    "pending": [],
    "position": null,
    "focus": "SPY",
    "charge": 0,
-   "thought": "Price above VWAP 724.79. No cross yet.",
+   "thought": "Waiting for the market.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -149,17 +147,16 @@
    "symbols": [
     "SPY",
     "QQQ",
-    "IWM",
-    "XP"
+    "IWM"
    ],
-   "symbol_count": 4,
+   "symbol_count": 3,
    "state": "watching",
    "open_count": 0,
    "pending": [],
    "position": null,
-   "focus": "QQQ",
-   "charge": 40,
-   "thought": "Uptrend. Waiting for a dip to the 9 EMA.",
+   "focus": "SPY",
+   "charge": 0,
+   "thought": "Waiting for the market.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -181,17 +178,16 @@
    "symbols": [
     "SPY",
     "QQQ",
-    "IWM",
-    "XP"
+    "IWM"
    ],
-   "symbol_count": 4,
-   "state": "charging",
+   "symbol_count": 3,
+   "state": "watching",
    "open_count": 0,
    "pending": [],
    "position": null,
-   "focus": "XP",
-   "charge": 85,
-   "thought": "Strong move against the hourly trend. Not fading it.",
+   "focus": "SPY",
+   "charge": 0,
+   "thought": "Waiting for the market.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -213,17 +209,16 @@
    "symbols": [
     "SPY",
     "QQQ",
-    "IWM",
-    "XP"
+    "IWM"
    ],
-   "symbol_count": 4,
-   "state": "charging",
+   "symbol_count": 3,
+   "state": "watching",
    "open_count": 0,
    "pending": [],
    "position": null,
    "focus": "SPY",
-   "charge": 85,
-   "thought": "Setup is ready but outside the trading windows.",
+   "charge": 0,
+   "thought": "Waiting for the market.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -251,9 +246,9 @@
    "open_count": 0,
    "pending": [],
    "position": null,
-   "focus": "BTC/USD",
-   "charge": 55,
-   "thought": "Channel 59641.45 to 59818.07. Waiting for a break.",
+   "focus": "ETH/USD",
+   "charge": 28,
+   "thought": "Channel 1625.73 to 1658.74. Waiting for a break.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -509,36 +504,22 @@
   }
  ],
  "regime": {
-  "lead": {
-   "symbol": "SPY",
-   "bias": 3,
-   "regime": "chop",
-   "rvol": 1.0,
-   "liquidity": {
-    "prior day high": 718.4,
-    "prior day low": 695.54,
-    "opening range high": 726.05,
-    "opening range low": 720.99
-   },
-   "fvgs": 3
-  },
+  "lead": null,
   "crypto": {
    "symbol": "BTC/USD",
    "bias": -3,
-   "regime": "chop",
+   "regime": "normal",
    "rvol": null,
    "liquidity": {
-    "prior day high": 61515.96,
-    "prior day low": 59849.39
+    "prior day high": 60919.35,
+    "prior day low": 58205.65
    },
-   "fvgs": 16
+   "fvgs": 13
   }
  },
  "scanner": {
-  "picks": [
-   "XP"
-  ],
-  "note": "XP +18.3%"
+  "picks": [],
+  "note": "Scanner runs at 9:35 ET on market days."
  },
  "fills": {
   "n": 8,
@@ -664,312 +645,7 @@
   },
   "verdict": "not enough trades yet (need ~40)"
  },
- "gates": {
-  "day": "2026-11-27",
-  "counts": {
-   "liquid": 787,
-   "gap": 14,
-   "gap_atr": 7,
-   "volume": 6,
-   "short_rule": 6,
-   "calm": 5,
-   "gap_band": 4,
-   "thin_history": 1,
-   "odds": 3,
-   "news": 0
-  },
-  "picked": 0,
-  "stocks": [
-   {
-    "sym": "XP",
-    "gap": 20.3,
-    "gap_atr": 3.9,
-    "rvol": 21.4,
-    "side": "short",
-    "level": 17.07,
-    "fail": "gap_band",
-    "aplus": {
-     "strong_close": false,
-     "big_body": true,
-     "under_25": true,
-     "jumpy": false,
-     "short": true,
-     "fades_gap": true
-    },
-    "rng_atr": 0.34,
-    "sure": true
-   },
-   {
-    "sym": "VRTX",
-    "gap": -8.0,
-    "gap_atr": 2.89,
-    "rvol": 15.5,
-    "side": "long",
-    "level": 520.45,
-    "fail": "odds",
-    "aplus": {
-     "strong_close": true,
-     "big_body": false,
-     "under_25": false,
-     "jumpy": false,
-     "short": false,
-     "fades_gap": true
-    },
-    "rng_atr": 0.22,
-    "sure": false,
-    "size_x": 0.712,
-    "short_ratio": 4.48,
-    "odds": 0.6
-   },
-   {
-    "sym": "BILI",
-    "gap": 7.0,
-    "gap_atr": 1.44,
-    "rvol": 9.3,
-    "side": "long",
-    "level": 12.29,
-    "fail": "news",
-    "aplus": {
-     "strong_close": false,
-     "big_body": false,
-     "under_25": true,
-     "jumpy": false,
-     "short": false,
-     "fades_gap": false,
-     "few_stories": false,
-     "no_analyst_news": true
-    },
-    "rng_atr": 0.2,
-    "sure": true,
-    "size_x": 1.423,
-    "short_ratio": 4.72,
-    "odds": 0.64,
-    "news": 0,
-    "score": 2
-   },
-   {
-    "sym": "KNTK",
-    "gap": 8.2,
-    "gap_atr": 2.6,
-    "rvol": 5.4,
-    "side": "long",
-    "level": 59.75,
-    "fail": "news",
-    "aplus": {
-     "strong_close": false,
-     "big_body": false,
-     "under_25": false,
-     "jumpy": false,
-     "short": false,
-     "fades_gap": false,
-     "few_stories": false,
-     "no_analyst_news": true
-    },
-    "rng_atr": 0.32,
-    "sure": true,
-    "size_x": 1.423,
-    "short_ratio": 6.08,
-    "odds": 0.72,
-    "news": 0,
-    "score": 1
-   },
-   {
-    "sym": "NU",
-    "gap": 8.6,
-    "gap_atr": 1.71,
-    "rvol": 4.9,
-    "side": "short",
-    "level": 13.31,
-    "fail": "news",
-    "aplus": {
-     "strong_close": false,
-     "big_body": false,
-     "under_25": true,
-     "jumpy": false,
-     "short": true,
-     "fades_gap": true,
-     "few_stories": false,
-     "no_analyst_news": true
-    },
-    "rng_atr": 0.32,
-    "sure": true,
-    "size_x": 0.474,
-    "short_ratio": 2.46,
-    "odds": 0.8,
-    "news": 0,
-    "score": 4
-   },
-   {
-    "sym": "VERA",
-    "gap": 15.6,
-    "gap_atr": 2.75,
-    "rvol": 4.1,
-    "side": "long",
-    "level": 35.3,
-    "fail": "calm",
-    "aplus": {
-     "strong_close": true,
-     "big_body": true,
-     "under_25": false,
-     "jumpy": false,
-     "short": false,
-     "fades_gap": false
-    },
-    "rng_atr": 0.75,
-    "sure": false
-   },
-   {
-    "sym": "LITE",
-    "gap": 7.6,
-    "gap_atr": 0.57,
-    "rvol": 4.0,
-    "side": "short",
-    "level": 509.62,
-    "fail": "gap_atr",
-    "aplus": {
-     "strong_close": false,
-     "big_body": false,
-     "under_25": false,
-     "jumpy": true,
-     "short": true,
-     "fades_gap": true
-    }
-   },
-   {
-    "sym": "COHR",
-    "gap": 7.3,
-    "gap_atr": 0.52,
-    "rvol": 3.8,
-    "side": "long",
-    "level": 212.85,
-    "fail": "gap_atr",
-    "aplus": {
-     "strong_close": false,
-     "big_body": false,
-     "under_25": false,
-     "jumpy": true,
-     "short": false,
-     "fades_gap": false
-    }
-   },
-   {
-    "sym": "SNDK",
-    "gap": 8.5,
-    "gap_atr": 0.05,
-    "rvol": 2.0,
-    "side": "short",
-    "level": 78.26,
-    "fail": "gap_atr",
-    "aplus": {
-     "strong_close": false,
-     "big_body": true,
-     "under_25": false,
-     "jumpy": true,
-     "short": true,
-     "fades_gap": true
-    }
-   },
-   {
-    "sym": "PPTA",
-    "gap": 7.0,
-    "gap_atr": 0.74,
-    "rvol": 2.0,
-    "side": "short",
-    "level": 16.24,
-    "fail": "gap_atr",
-    "aplus": {
-     "strong_close": false,
-     "big_body": false,
-     "under_25": true,
-     "jumpy": true,
-     "short": true,
-     "fades_gap": true
-    }
-   },
-   {
-    "sym": "PBR",
-    "gap": 10.3,
-    "gap_atr": 2.84,
-    "rvol": 2.0,
-    "side": "short",
-    "level": 17.55,
-    "fail": "volume",
-    "aplus": {
-     "strong_close": true,
-     "big_body": true,
-     "under_25": true,
-     "jumpy": false,
-     "short": true,
-     "fades_gap": true
-    }
-   },
-   {
-    "sym": "AAOI",
-    "gap": 8.8,
-    "gap_atr": 0.52,
-    "rvol": 0.7,
-    "side": "short",
-    "level": 39.36,
-    "fail": "gap_atr",
-    "aplus": {
-     "strong_close": false,
-     "big_body": true,
-     "under_25": false,
-     "jumpy": true,
-     "short": true,
-     "fades_gap": true
-    }
-   },
-   {
-    "sym": "AXTI",
-    "gap": 8.6,
-    "gap_atr": 0.45,
-    "rvol": 0.6,
-    "side": "short",
-    "level": 33.72,
-    "fail": "gap_atr",
-    "aplus": {
-     "strong_close": true,
-     "big_body": true,
-     "under_25": false,
-     "jumpy": true,
-     "short": true,
-     "fades_gap": true
-    }
-   },
-   {
-    "sym": "GLXY",
-    "gap": 9.0,
-    "gap_atr": 0.67,
-    "rvol": 0.3,
-    "side": "short",
-    "level": 12,
-    "fail": "gap_atr",
-    "aplus": {
-     "strong_close": true,
-     "big_body": true,
-     "under_25": true,
-     "jumpy": true,
-     "short": true,
-     "fades_gap": true
-    }
-   }
-  ],
-  "news_ok": true,
-  "rules": {
-   "min_price": 10,
-   "min_gap": 0.07,
-   "min_gap_atr": 1.0,
-   "min_rvol": 3.0,
-   "top_n": 10
-  },
-  "entries": {
-   "placed": 0,
-   "filled": 0,
-   "cancelled": 0,
-   "syms": {}
-  }
- },
+ "gates": null,
  "history": [
   {
    "date": "2026-11-05",
