@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T21:03:00+00:00",
+ "updated": "2026-12-01T21:04:00+00:00",
  "mode": "paper",
  "market_open": false,
  "halted": null,
@@ -262,7 +262,7 @@
    "pending": [],
    "position": null,
    "focus": "BTC/USD",
-   "charge": 31,
+   "charge": 16,
    "thought": "Channel 60316.83 to 60607.70. Waiting for a break.",
    "pnl_today": 0,
    "trades_today": 0,
