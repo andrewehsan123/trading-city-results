@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T19:28:00+00:00",
+ "updated": "2026-12-01T19:43:00+00:00",
  "mode": "paper",
  "market_open": true,
  "halted": null,
@@ -62,8 +62,8 @@
    "pending": [],
    "position": null,
    "focus": "SPY",
-   "charge": 59,
-   "thought": "Noise area 725.23 to 742.48. Next check on the half hour.",
+   "charge": 56,
+   "thought": "Noise area 725.13 to 742.58. Next check on the half hour.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -129,9 +129,9 @@
    "open_count": 0,
    "pending": [],
    "position": null,
-   "focus": "MSTU",
-   "charge": 6,
-   "thought": "Price above VWAP 10.54. No cross yet.",
+   "focus": "SPY",
+   "charge": 0,
+   "thought": "Price above VWAP 737.50. No cross yet.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -163,7 +163,7 @@
    "open_count": 0,
    "pending": [],
    "position": null,
-   "focus": "QQQ",
+   "focus": "MSTU",
    "charge": 80,
    "thought": "Uptrend. Price is testing the 9 EMA.",
    "pnl_today": 0,
@@ -197,9 +197,9 @@
    "open_count": 0,
    "pending": [],
    "position": null,
-   "focus": "SPY",
-   "charge": 96,
-   "thought": "Sharp dip in an uptrend (RSI 4). Buying the snap back.",
+   "focus": "QQQ",
+   "charge": 78,
+   "thought": "RSI(2) 21. Nothing stretched enough.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -232,7 +232,7 @@
    "pending": [],
    "position": null,
    "focus": "MSTU",
-   "charge": 34,
+   "charge": 31,
    "thought": "Nearest liquidity: opening range high 10.67. Waiting for a sweep.",
    "pnl_today": 0,
    "trades_today": 0,
@@ -257,13 +257,13 @@
     "ETH/USD"
    ],
    "symbol_count": 2,
-   "state": "charging",
+   "state": "watching",
    "open_count": 0,
    "pending": [],
    "position": null,
    "focus": "ETH/USD",
-   "charge": 72,
-   "thought": "Channel 1679.91 to 1693.65. Waiting for a break.",
+   "charge": 54,
+   "thought": "Channel 1687.77 to 1693.65. Waiting for a break.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -521,16 +521,16 @@
  "regime": {
   "lead": {
    "symbol": "SPY",
-   "bias": 3,
+   "bias": 2,
    "regime": "chop",
-   "rvol": 0.47,
+   "rvol": 0.46,
    "liquidity": {
     "prior day high": 735.73,
     "prior day low": 728.95,
     "opening range high": 736.6,
     "opening range low": 734.45
    },
-   "fvgs": 6
+   "fvgs": 4
   },
   "crypto": {
    "symbol": "BTC/USD",
@@ -541,7 +541,7 @@
     "prior day high": 60569.37,
     "prior day low": 57787.32
    },
-   "fvgs": 7
+   "fvgs": 6
   }
  },
  "scanner": {
