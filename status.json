@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-01T14:28:00+00:00",
+ "updated": "2026-12-01T14:43:00+00:00",
  "mode": "paper",
- "market_open": false,
+ "market_open": true,
  "halted": null,
  "equity": 101291.52,
  "day_pnl": 0,
@@ -27,14 +27,14 @@
     "PLTR",
     "COIN"
    ],
-   "symbol_count": 50,
-   "state": "watching",
+   "symbol_count": 53,
+   "state": "charging",
    "open_count": 0,
    "pending": [],
    "position": null,
-   "focus": "AAPL",
-   "charge": 0,
-   "thought": "Waiting for the market.",
+   "focus": "AMZN",
+   "charge": 90,
+   "thought": "In play (1.1x volume). Buy stop at 254.88, stop-loss 249.87.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -62,8 +62,8 @@
    "pending": [],
    "position": null,
    "focus": "SPY",
-   "charge": 0,
-   "thought": "Waiting for the market.",
+   "charge": 53,
+   "thought": "Noise area 729.75 to 737.94. Next check on the half hour.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -85,16 +85,19 @@
    "symbols": [
     "SPY",
     "QQQ",
-    "IWM"
+    "IWM",
+    "BEX",
+    "CBRS",
+    "MSTU"
    ],
-   "symbol_count": 3,
+   "symbol_count": 6,
    "state": "watching",
    "open_count": 0,
    "pending": [],
    "position": null,
    "focus": "SPY",
-   "charge": 0,
-   "thought": "Waiting for the market.",
+   "charge": 34,
+   "thought": "Building the opening range: 734.45 to 736.60.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -116,16 +119,19 @@
    "symbols": [
     "SPY",
     "QQQ",
-    "IWM"
+    "IWM",
+    "BEX",
+    "CBRS",
+    "MSTU"
    ],
-   "symbol_count": 3,
-   "state": "watching",
+   "symbol_count": 6,
+   "state": "charging",
    "open_count": 0,
    "pending": [],
    "position": null,
-   "focus": "SPY",
-   "charge": 0,
-   "thought": "Waiting for the market.",
+   "focus": "QQQ",
+   "charge": 99,
+   "thought": "VWAP 660.92. Waiting for the 10:00 to 3:00 window.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -147,16 +153,19 @@
    "symbols": [
     "SPY",
     "QQQ",
-    "IWM"
+    "IWM",
+    "BEX",
+    "CBRS",
+    "MSTU"
    ],
-   "symbol_count": 3,
+   "symbol_count": 6,
    "state": "watching",
    "open_count": 0,
    "pending": [],
    "position": null,
    "focus": "SPY",
    "charge": 0,
-   "thought": "Waiting for the market.",
+   "thought": "Letting the averages settle.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -178,16 +187,19 @@
    "symbols": [
     "SPY",
     "QQQ",
-    "IWM"
+    "IWM",
+    "BEX",
+    "CBRS",
+    "MSTU"
    ],
-   "symbol_count": 3,
+   "symbol_count": 6,
    "state": "watching",
    "open_count": 0,
    "pending": [],
    "position": null,
    "focus": "SPY",
    "charge": 0,
-   "thought": "Waiting for the market.",
+   "thought": "Waiting for enough data.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -209,16 +221,19 @@
    "symbols": [
     "SPY",
     "QQQ",
-    "IWM"
+    "IWM",
+    "BEX",
+    "CBRS",
+    "MSTU"
    ],
-   "symbol_count": 3,
+   "symbol_count": 6,
    "state": "watching",
    "open_count": 0,
    "pending": [],
    "position": null,
-   "focus": "SPY",
-   "charge": 0,
-   "thought": "Waiting for the market.",
+   "focus": "QQQ",
+   "charge": 50,
+   "thought": "Swept the prior day high at 661.74. Waiting for a fair value gap.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -246,9 +261,9 @@
    "open_count": 0,
    "pending": [],
    "position": null,
-   "focus": "ETH/USD",
-   "charge": 26,
-   "thought": "Channel 1689.97 to 1709.33. Waiting for a break.",
+   "focus": "BTC/USD",
+   "charge": 61,
+   "thought": "Channel 60068.75 to 60780.45. Waiting for a break.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -262,6 +277,138 @@
   }
  ],
  "tape": [
+  {
+   "t": "2026-12-01T14:35:00+00:00",
+   "worker": "opener",
+   "kind": "shadow",
+   "text": "OPENER (shadow) would long XYZ: Stock in play, 3.9x opening volume"
+  },
+  {
+   "t": "2026-12-01T14:35:00+00:00",
+   "worker": "opener",
+   "kind": "shadow",
+   "text": "OPENER (shadow) would long XOM: Stock in play, 1.3x opening volume"
+  },
+  {
+   "t": "2026-12-01T14:35:00+00:00",
+   "worker": "opener",
+   "kind": "shadow",
+   "text": "OPENER (shadow) would short UBER: Stock in play, 1.6x opening volume"
+  },
+  {
+   "t": "2026-12-01T14:35:00+00:00",
+   "worker": "opener",
+   "kind": "shadow",
+   "text": "OPENER (shadow) would long SNOW: Stock in play, 2.6x opening volume"
+  },
+  {
+   "t": "2026-12-01T14:35:00+00:00",
+   "worker": "opener",
+   "kind": "shadow",
+   "text": "OPENER (shadow) would short SHOP: Stock in play, 1.3x opening volume"
+  },
+  {
+   "t": "2026-12-01T14:35:00+00:00",
+   "worker": "opener",
+   "kind": "shadow",
+   "text": "OPENER (shadow) would long RIVN: Stock in play, 1.2x opening volume"
+  },
+  {
+   "t": "2026-12-01T14:35:00+00:00",
+   "worker": "opener",
+   "kind": "shadow",
+   "text": "OPENER (shadow) would long RIOT: Stock in play, 6.5x opening volume"
+  },
+  {
+   "t": "2026-12-01T14:35:00+00:00",
+   "worker": "opener",
+   "kind": "shadow",
+   "text": "OPENER (shadow) would long PLTR: Stock in play, 1.7x opening volume"
+  },
+  {
+   "t": "2026-12-01T14:35:00+00:00",
+   "worker": "opener",
+   "kind": "shadow",
+   "text": "OPENER (shadow) would short PANW: Stock in play, 1.5x opening volume"
+  },
+  {
+   "t": "2026-12-01T14:35:00+00:00",
+   "worker": "opener",
+   "kind": "shadow",
+   "text": "OPENER (shadow) would long MSTU: Stock in play, 3.5x opening volume"
+  },
+  {
+   "t": "2026-12-01T14:35:00+00:00",
+   "worker": "opener",
+   "kind": "shadow",
+   "text": "OPENER (shadow) would long MSTR: Stock in play, 1.7x opening volume"
+  },
+  {
+   "t": "2026-12-01T14:35:00+00:00",
+   "worker": "opener",
+   "kind": "shadow",
+   "text": "OPENER (shadow) would short INTC: Stock in play, 1.5x opening volume"
+  },
+  {
+   "t": "2026-12-01T14:35:00+00:00",
+   "worker": "opener",
+   "kind": "shadow",
+   "text": "OPENER (shadow) would long GOOGL: Stock in play, 1.1x opening volume"
+  },
+  {
+   "t": "2026-12-01T14:35:00+00:00",
+   "worker": "opener",
+   "kind": "shadow",
+   "text": "OPENER (shadow) would long CRM: Stock in play, 2.1x opening volume"
+  },
+  {
+   "t": "2026-12-01T14:35:00+00:00",
+   "worker": "opener",
+   "kind": "shadow",
+   "text": "OPENER (shadow) would short CCL: Stock in play, 3.3x opening volume"
+  },
+  {
+   "t": "2026-12-01T14:35:00+00:00",
+   "worker": "opener",
+   "kind": "shadow",
+   "text": "OPENER (shadow) would long CBRS: Stock in play, 3.5x opening volume"
+  },
+  {
+   "t": "2026-12-01T14:35:00+00:00",
+   "worker": "opener",
+   "kind": "shadow",
+   "text": "OPENER (shadow) would long BEX: Stock in play, 5.1x opening volume"
+  },
+  {
+   "t": "2026-12-01T14:35:00+00:00",
+   "worker": "opener",
+   "kind": "shadow",
+   "text": "OPENER (shadow) would long BAC: Stock in play, 2.3x opening volume"
+  },
+  {
+   "t": "2026-12-01T14:35:00+00:00",
+   "worker": "opener",
+   "kind": "shadow",
+   "text": "OPENER (shadow) would long AMZN: Stock in play, 1.1x opening volume"
+  },
+  {
+   "t": "2026-12-01T14:35:00+00:00",
+   "worker": "opener",
+   "kind": "shadow",
+   "text": "OPENER (shadow) would short AAL: Stock in play, 2.4x opening volume"
+  },
+  {
+   "t": "2026-12-01T14:35:07.528756+00:00",
+   "worker": "scanner",
+   "kind": "scan",
+   "text": "Stocks in play: BEX +23.8%, CBRS +18.1%, MSTU +15.4%"
+  },
+  {
+   "t": "2026-12-01T14:31:06.563471+00:00",
+   "worker": "gapgo",
+   "kind": "scan",
+   "text": "GAP&GO picked 0: no gappers today"
+  },
   {
    "t": "2026-11-30T18:39:00+00:00",
    "worker": "sweep",
@@ -369,142 +516,22 @@
    "worker": "trend",
    "kind": "shadow",
    "text": "TREND (shadow) would long SMMT: Trend pullback long"
-  },
-  {
-   "t": "2026-11-30T15:01:00+00:00",
-   "worker": "vwap",
-   "kind": "shadow",
-   "text": "VWAP (shadow) would long QQQ: VWAP reclaim"
-  },
-  {
-   "t": "2026-11-30T14:58:00+00:00",
-   "worker": "trend",
-   "kind": "shadow",
-   "text": "TREND (shadow) would long LIND: Trend pullback long"
-  },
-  {
-   "t": "2026-11-30T14:52:00+00:00",
-   "worker": "orb",
-   "kind": "shadow",
-   "text": "ORB (shadow) would long SMMT: Opening range breakout up"
-  },
-  {
-   "t": "2026-11-30T14:39:00+00:00",
-   "worker": "opener",
-   "kind": "shadow",
-   "text": "OPENER (shadow) would long SMMT: Stock in play, 9.7x opening volume"
-  },
-  {
-   "t": "2026-11-30T14:35:00+00:00",
-   "worker": "opener",
-   "kind": "shadow",
-   "text": "OPENER (shadow) would short TSLA: Stock in play, 1.5x opening volume"
-  },
-  {
-   "t": "2026-11-30T14:35:00+00:00",
-   "worker": "opener",
-   "kind": "shadow",
-   "text": "OPENER (shadow) would long SNOW: Stock in play, 2.6x opening volume"
-  },
-  {
-   "t": "2026-11-30T14:35:00+00:00",
-   "worker": "opener",
-   "kind": "shadow",
-   "text": "OPENER (shadow) would short SHOP: Stock in play, 1.3x opening volume"
-  },
-  {
-   "t": "2026-11-30T14:35:00+00:00",
-   "worker": "opener",
-   "kind": "shadow",
-   "text": "OPENER (shadow) would short PYPL: Stock in play, 1.4x opening volume"
-  },
-  {
-   "t": "2026-11-30T14:35:00+00:00",
-   "worker": "opener",
-   "kind": "shadow",
-   "text": "OPENER (shadow) would long MU: Stock in play, 2.0x opening volume"
-  },
-  {
-   "t": "2026-11-30T14:35:00+00:00",
-   "worker": "opener",
-   "kind": "shadow",
-   "text": "OPENER (shadow) would long MSTR: Stock in play, 1.0x opening volume"
-  },
-  {
-   "t": "2026-11-30T14:35:00+00:00",
-   "worker": "opener",
-   "kind": "shadow",
-   "text": "OPENER (shadow) would short MSFT: Stock in play, 1.1x opening volume"
-  },
-  {
-   "t": "2026-11-30T14:35:00+00:00",
-   "worker": "opener",
-   "kind": "shadow",
-   "text": "OPENER (shadow) would long META: Stock in play, 1.6x opening volume"
-  },
-  {
-   "t": "2026-11-30T14:35:00+00:00",
-   "worker": "opener",
-   "kind": "shadow",
-   "text": "OPENER (shadow) would short LLY: Stock in play, 1.0x opening volume"
-  },
-  {
-   "t": "2026-11-30T14:35:00+00:00",
-   "worker": "opener",
-   "kind": "shadow",
-   "text": "OPENER (shadow) would long GOOGL: Stock in play, 1.1x opening volume"
-  },
-  {
-   "t": "2026-11-30T14:35:00+00:00",
-   "worker": "opener",
-   "kind": "shadow",
-   "text": "OPENER (shadow) would short GM: Stock in play, 1.1x opening volume"
-  },
-  {
-   "t": "2026-11-30T14:35:00+00:00",
-   "worker": "opener",
-   "kind": "shadow",
-   "text": "OPENER (shadow) would long DIS: Stock in play, 1.5x opening volume"
-  },
-  {
-   "t": "2026-11-30T14:35:00+00:00",
-   "worker": "opener",
-   "kind": "shadow",
-   "text": "OPENER (shadow) would long CRWD: Stock in play, 1.1x opening volume"
-  },
-  {
-   "t": "2026-11-30T14:35:00+00:00",
-   "worker": "opener",
-   "kind": "shadow",
-   "text": "OPENER (shadow) would short COST: Stock in play, 1.5x opening volume"
-  },
-  {
-   "t": "2026-11-30T14:35:00+00:00",
-   "worker": "opener",
-   "kind": "shadow",
-   "text": "OPENER (shadow) would long COIN: Stock in play, 1.2x opening volume"
-  },
-  {
-   "t": "2026-11-30T14:35:07.762635+00:00",
-   "worker": "scanner",
-   "kind": "scan",
-   "text": "Stocks in play: AEHL +84.3%, SMMT +67.3%, LIND +24.5%"
-  },
-  {
-   "t": "2026-11-30T14:31:06.787160+00:00",
-   "worker": "gapgo",
-   "kind": "scan",
-   "text": "GAP&GO picked 0: no gappers today"
-  },
-  {
-   "t": "2026-11-27T16:59:00+00:00",
-   "worker": "snapback",
-   "kind": "shadow",
-   "text": "SNAPBACK (shadow) would long QQQ: RSI(2) oversold in uptrend"
   }
  ],
  "regime": {
-  "lead": null,
+  "lead": {
+   "symbol": "SPY",
+   "bias": 2,
+   "regime": "chop",
+   "rvol": 0.46,
+   "liquidity": {
+    "prior day high": 735.73,
+    "prior day low": 728.95,
+    "opening range high": 736.6,
+    "opening range low": 734.45
+   },
+   "fvgs": 3
+  },
   "crypto": {
    "symbol": "BTC/USD",
    "bias": -1,
@@ -514,12 +541,16 @@
     "prior day high": 60569.37,
     "prior day low": 57787.32
    },
-   "fvgs": 9
+   "fvgs": 6
   }
  },
  "scanner": {
-  "picks": [],
-  "note": "Scanner runs at 9:35 ET on market days."
+  "picks": [
+   "BEX",
+   "CBRS",
+   "MSTU"
+  ],
+  "note": "BEX +23.8%, CBRS +18.1%, MSTU +15.4%"
  },
  "fills": {
   "n": 8,
@@ -645,7 +676,158 @@
   },
   "verdict": "not enough trades yet (need ~40)"
  },
- "gates": null,
+ "gates": {
+  "day": "2026-12-01",
+  "counts": {
+   "liquid": 775,
+   "gap": 7,
+   "gap_atr": 3,
+   "volume": 1,
+   "short_rule": 1,
+   "thin_history": 1,
+   "calm": 1,
+   "odds": 0,
+   "news": 0
+  },
+  "picked": 0,
+  "stocks": [
+   {
+    "sym": "BE",
+    "gap": 8.9,
+    "gap_atr": 0.8,
+    "rvol": 5.4,
+    "side": "long",
+    "level": 221.71,
+    "fail": "gap_atr",
+    "aplus": {
+     "strong_close": true,
+     "big_body": true,
+     "under_25": false,
+     "jumpy": true,
+     "short": false,
+     "fades_gap": false
+    }
+   },
+   {
+    "sym": "PCVX",
+    "gap": -14.7,
+    "gap_atr": 3.13,
+    "rvol": 4.1,
+    "side": "long",
+    "level": 57,
+    "fail": "gap_band",
+    "aplus": {
+     "strong_close": false,
+     "big_body": true,
+     "under_25": false,
+     "jumpy": false,
+     "short": false,
+     "fades_gap": true
+    },
+    "rng_atr": 0.49,
+    "sure": true
+   },
+   {
+    "sym": "HUT",
+    "gap": 7.8,
+    "gap_atr": 0.65,
+    "rvol": 3.5,
+    "side": "long",
+    "level": 62,
+    "fail": "gap_atr",
+    "aplus": {
+     "strong_close": false,
+     "big_body": true,
+     "under_25": false,
+     "jumpy": true,
+     "short": false,
+     "fades_gap": false
+    }
+   },
+   {
+    "sym": "CBRS",
+    "gap": 17.0,
+    "gap_atr": 1.46,
+    "rvol": 2.9,
+    "side": "short",
+    "level": 112.4,
+    "fail": "volume",
+    "aplus": {
+     "strong_close": false,
+     "big_body": false,
+     "under_25": false,
+     "jumpy": true,
+     "short": true,
+     "fades_gap": true
+    }
+   },
+   {
+    "sym": "AEHR",
+    "gap": 9.8,
+    "gap_atr": 0.69,
+    "rvol": 0.9,
+    "side": "short",
+    "level": 50.39,
+    "fail": "gap_atr",
+    "aplus": {
+     "strong_close": true,
+     "big_body": true,
+     "under_25": false,
+     "jumpy": true,
+     "short": true,
+     "fades_gap": true
+    }
+   },
+   {
+    "sym": "RBRK",
+    "gap": -11.7,
+    "gap_atr": 1.66,
+    "rvol": 0.7,
+    "side": "long",
+    "level": 103.16,
+    "fail": "volume",
+    "aplus": {
+     "strong_close": true,
+     "big_body": true,
+     "under_25": false,
+     "jumpy": true,
+     "short": false,
+     "fades_gap": true
+    }
+   },
+   {
+    "sym": "LFTO",
+    "gap": -7.0,
+    "gap_atr": 0.79,
+    "rvol": 0.3,
+    "side": "long",
+    "level": 23.34,
+    "fail": "gap_atr",
+    "aplus": {
+     "strong_close": true,
+     "big_body": true,
+     "under_25": true,
+     "jumpy": true,
+     "short": false,
+     "fades_gap": true
+    }
+   }
+  ],
+  "news_ok": false,
+  "rules": {
+   "min_price": 10,
+   "min_gap": 0.07,
+   "min_gap_atr": 1.0,
+   "min_rvol": 3.0,
+   "top_n": 10
+  },
+  "entries": {
+   "placed": 0,
+   "filled": 0,
+   "cancelled": 0,
+   "syms": {}
+  }
+ },
  "history": [
   {
    "date": "2026-11-05",
