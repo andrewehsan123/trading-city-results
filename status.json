@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T21:04:00+00:00",
+ "updated": "2026-12-01T14:28:00+00:00",
  "mode": "paper",
  "market_open": false,
  "halted": null,
@@ -27,14 +27,14 @@
     "PLTR",
     "COIN"
    ],
-   "symbol_count": 53,
-   "state": "charging",
+   "symbol_count": 50,
+   "state": "watching",
    "open_count": 0,
    "pending": [],
    "position": null,
-   "focus": "MSFT",
-   "charge": 90,
-   "thought": "In play (1.1x volume). Short stop at 492.46, stop-loss 500.46.",
+   "focus": "AAPL",
+   "charge": 0,
+   "thought": "Waiting for the market.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -62,8 +62,8 @@
    "pending": [],
    "position": null,
    "focus": "SPY",
-   "charge": 27,
-   "thought": "Noise area 719.69 to 740.45. Next check on the half hour.",
+   "charge": 0,
+   "thought": "Waiting for the market.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -85,19 +85,16 @@
    "symbols": [
     "SPY",
     "QQQ",
-    "IWM",
-    "AEHL",
-    "SMMT",
-    "LIND"
+    "IWM"
    ],
-   "symbol_count": 6,
+   "symbol_count": 3,
    "state": "watching",
    "open_count": 0,
    "pending": [],
    "position": null,
    "focus": "SPY",
    "charge": 0,
-   "thought": "Done for the day.",
+   "thought": "Waiting for the market.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -119,19 +116,16 @@
    "symbols": [
     "SPY",
     "QQQ",
-    "IWM",
-    "AEHL",
-    "SMMT",
-    "LIND"
+    "IWM"
    ],
-   "symbol_count": 6,
-   "state": "charging",
+   "symbol_count": 3,
+   "state": "watching",
    "open_count": 0,
    "pending": [],
    "position": null,
    "focus": "SPY",
-   "charge": 91,
-   "thought": "VWAP 733.01. Waiting for the 10:00 to 3:00 window.",
+   "charge": 0,
+   "thought": "Waiting for the market.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -153,19 +147,16 @@
    "symbols": [
     "SPY",
     "QQQ",
-    "IWM",
-    "AEHL",
-    "SMMT",
-    "LIND"
+    "IWM"
    ],
-   "symbol_count": 6,
+   "symbol_count": 3,
    "state": "watching",
    "open_count": 0,
    "pending": [],
    "position": null,
    "focus": "SPY",
    "charge": 0,
-   "thought": "Too late in the day.",
+   "thought": "Waiting for the market.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -187,19 +178,16 @@
    "symbols": [
     "SPY",
     "QQQ",
-    "IWM",
-    "AEHL",
-    "SMMT",
-    "LIND"
+    "IWM"
    ],
-   "symbol_count": 6,
+   "symbol_count": 3,
    "state": "watching",
    "open_count": 0,
    "pending": [],
    "position": null,
    "focus": "SPY",
    "charge": 0,
-   "thought": "Too late in the day.",
+   "thought": "Waiting for the market.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -221,19 +209,16 @@
    "symbols": [
     "SPY",
     "QQQ",
-    "IWM",
-    "AEHL",
-    "SMMT",
-    "LIND"
+    "IWM"
    ],
-   "symbol_count": 6,
+   "symbol_count": 3,
    "state": "watching",
    "open_count": 0,
    "pending": [],
    "position": null,
    "focus": "SPY",
-   "charge": 50,
-   "thought": "Swept the opening range high at 733.42. Waiting for a fair value gap.",
+   "charge": 0,
+   "thought": "Waiting for the market.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -257,13 +242,13 @@
     "ETH/USD"
    ],
    "symbol_count": 2,
-   "state": "charging",
+   "state": "watching",
    "open_count": 0,
    "pending": [],
    "position": null,
    "focus": "ETH/USD",
-   "charge": 98,
-   "thought": "Channel 1616.25 to 1635.56. Waiting for a break.",
+   "charge": 26,
+   "thought": "Channel 1689.97 to 1709.33. Waiting for a break.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -519,38 +504,22 @@
   }
  ],
  "regime": {
-  "lead": {
-   "symbol": "SPY",
-   "bias": 2,
-   "regime": "chop",
-   "rvol": 1.0,
-   "liquidity": {
-    "prior day high": 729.12,
-    "prior day low": 719.66,
-    "opening range high": 733.42,
-    "opening range low": 730.61
-   },
-   "fvgs": 6
-  },
+  "lead": null,
   "crypto": {
    "symbol": "BTC/USD",
-   "bias": 0,
-   "regime": "trend",
+   "bias": -1,
+   "regime": "chop",
    "rvol": null,
    "liquidity": {
-    "prior day high": 60919.35,
-    "prior day low": 58205.65
+    "prior day high": 60569.37,
+    "prior day low": 57787.32
    },
-   "fvgs": 17
+   "fvgs": 9
   }
  },
  "scanner": {
-  "picks": [
-   "AEHL",
-   "SMMT",
-   "LIND"
-  ],
-  "note": "AEHL +84.3%, SMMT +67.3%, LIND +24.5%"
+  "picks": [],
+  "note": "Scanner runs at 9:35 ET on market days."
  },
  "fills": {
   "n": 8,
@@ -676,100 +645,7 @@
   },
   "verdict": "not enough trades yet (need ~40)"
  },
- "gates": {
-  "day": "2026-11-30",
-  "counts": {
-   "liquid": 822,
-   "gap": 3,
-   "gap_atr": 2,
-   "volume": 2,
-   "short_rule": 2,
-   "calm": 1,
-   "gap_band": 1,
-   "odds": 1,
-   "news": 0
-  },
-  "picked": 0,
-  "stocks": [
-   {
-    "sym": "SMMT",
-    "gap": 60.5,
-    "gap_atr": 5.75,
-    "rvol": 6.6,
-    "side": "short",
-    "level": 16.45,
-    "fail": "calm",
-    "aplus": {
-     "strong_close": false,
-     "big_body": false,
-     "under_25": true,
-     "jumpy": true,
-     "short": true,
-     "fades_gap": true
-    },
-    "rng_atr": 0.85,
-    "sure": false
-   },
-   {
-    "sym": "BNTX",
-    "gap": 8.6,
-    "gap_atr": 2.67,
-    "rvol": 3.4,
-    "side": "short",
-    "level": 95.93,
-    "fail": "tone",
-    "aplus": {
-     "strong_close": false,
-     "big_body": false,
-     "under_25": false,
-     "jumpy": false,
-     "short": true,
-     "fades_gap": true,
-     "few_stories": true,
-     "no_analyst_news": true
-    },
-    "rng_atr": 0.11,
-    "sure": true,
-    "size_x": 0.949,
-    "short_ratio": 2.11,
-    "odds": 0.84,
-    "news": 1,
-    "score": 4,
-    "tone": false
-   },
-   {
-    "sym": "STX",
-    "gap": 7.1,
-    "gap_atr": 0.75,
-    "rvol": 0.4,
-    "side": "short",
-    "level": 538.57,
-    "fail": "gap_atr",
-    "aplus": {
-     "strong_close": false,
-     "big_body": false,
-     "under_25": false,
-     "jumpy": true,
-     "short": true,
-     "fades_gap": true
-    }
-   }
-  ],
-  "news_ok": true,
-  "rules": {
-   "min_price": 10,
-   "min_gap": 0.07,
-   "min_gap_atr": 1.0,
-   "min_rvol": 3.0,
-   "top_n": 10
-  },
-  "entries": {
-   "placed": 0,
-   "filled": 0,
-   "cancelled": 0,
-   "syms": {}
-  }
- },
+ "gates": null,
  "history": [
   {
    "date": "2026-11-05",
