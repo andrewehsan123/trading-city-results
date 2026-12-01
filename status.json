@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T17:13:00+00:00",
+ "updated": "2026-12-01T17:28:00+00:00",
  "mode": "paper",
  "market_open": true,
  "halted": null,
@@ -62,8 +62,8 @@
    "pending": [],
    "position": null,
    "focus": "SPY",
-   "charge": 56,
-   "thought": "Noise area 726.74 to 740.97. Next check on the half hour.",
+   "charge": 64,
+   "thought": "Noise area 727.34 to 740.37. Next check on the half hour.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -131,7 +131,7 @@
    "position": null,
    "focus": "SPY",
    "charge": 0,
-   "thought": "Price above VWAP 737.03. No cross yet.",
+   "thought": "Price above VWAP 737.05. No cross yet.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -163,7 +163,7 @@
    "open_count": 0,
    "pending": [],
    "position": null,
-   "focus": "BEX",
+   "focus": "MSTU",
    "charge": 40,
    "thought": "Uptrend. Waiting for a dip to the 9 EMA.",
    "pnl_today": 0,
@@ -197,9 +197,9 @@
    "open_count": 0,
    "pending": [],
    "position": null,
-   "focus": "QQQ",
-   "charge": 80,
-   "thought": "RSI(2) 20. Nothing stretched enough.",
+   "focus": "CBRS",
+   "charge": 78,
+   "thought": "Strong move against the hourly trend. Not fading it.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -232,7 +232,7 @@
    "pending": [],
    "position": null,
    "focus": "MSTU",
-   "charge": 35,
+   "charge": 40,
    "thought": "Nearest liquidity: opening range high 10.67. Waiting for a sweep.",
    "pnl_today": 0,
    "trades_today": 0,
@@ -261,9 +261,9 @@
    "open_count": 0,
    "pending": [],
    "position": null,
-   "focus": "BTC/USD",
-   "charge": 68,
-   "thought": "Channel 60512.51 to 60918.07. Waiting for a break.",
+   "focus": "ETH/USD",
+   "charge": 28,
+   "thought": "Channel 1681.74 to 1691.31. Waiting for a break.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -521,27 +521,27 @@
  "regime": {
   "lead": {
    "symbol": "SPY",
-   "bias": 3,
+   "bias": 2,
    "regime": "chop",
-   "rvol": 0.5,
+   "rvol": 0.48,
    "liquidity": {
     "prior day high": 735.73,
     "prior day low": 728.95,
     "opening range high": 736.6,
     "opening range low": 734.45
    },
-   "fvgs": 2
+   "fvgs": 3
   },
   "crypto": {
    "symbol": "BTC/USD",
-   "bias": 2,
-   "regime": "chop",
+   "bias": -1,
+   "regime": "normal",
    "rvol": null,
    "liquidity": {
     "prior day high": 60569.37,
     "prior day low": 57787.32
    },
-   "fvgs": 4
+   "fvgs": 6
   }
  },
  "scanner": {
