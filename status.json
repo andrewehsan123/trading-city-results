@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-02T20:58:00+00:00",
+ "updated": "2026-12-02T21:03:00+00:00",
  "mode": "paper",
- "market_open": true,
+ "market_open": false,
  "halted": null,
  "equity": 101291.52,
  "day_pnl": 0,
@@ -256,9 +256,9 @@
    "open_count": 0,
    "pending": [],
    "position": null,
-   "focus": "BTC/USD",
-   "charge": 0,
-   "thought": "Channel 59587.71 to 59779.30. Waiting for a break.",
+   "focus": "ETH/USD",
+   "charge": 9,
+   "thought": "Channel 1667.66 to 1678.62. Waiting for a break.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -518,7 +518,7 @@
    "symbol": "SPY",
    "bias": 0,
    "regime": "trend",
-   "rvol": 0.42,
+   "rvol": 1.0,
    "liquidity": {
     "prior day high": 740.22,
     "prior day low": 733.47,
@@ -529,14 +529,14 @@
   },
   "crypto": {
    "symbol": "BTC/USD",
-   "bias": -2,
-   "regime": "normal",
+   "bias": -3,
+   "regime": "trend",
    "rvol": null,
    "liquidity": {
     "prior day high": 61426.24,
     "prior day low": 59198.26
    },
-   "fvgs": 7
+   "fvgs": 6
   }
  },
  "scanner": {
