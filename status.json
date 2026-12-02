@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T17:43:00+00:00",
+ "updated": "2026-12-02T17:58:00+00:00",
  "mode": "paper",
  "market_open": true,
  "halted": null,
@@ -62,8 +62,8 @@
    "pending": [],
    "position": null,
    "focus": "SPY",
-   "charge": 27,
-   "thought": "Noise area 732.12 to 745.00. Next check on the half hour.",
+   "charge": 34,
+   "thought": "Noise area 731.79 to 745.33. Next check on the half hour.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -128,8 +128,8 @@
    "pending": [],
    "position": null,
    "focus": "JEM",
-   "charge": 94,
-   "thought": "Price above VWAP 23.22. No cross yet.",
+   "charge": 75,
+   "thought": "Price above VWAP 23.23. No cross yet.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -194,8 +194,8 @@
    "pending": [],
    "position": null,
    "focus": "IWM",
-   "charge": 59,
-   "thought": "RSI(2) 40. Nothing stretched enough.",
+   "charge": 69,
+   "thought": "RSI(2) 31. Nothing stretched enough.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -257,8 +257,8 @@
    "pending": [],
    "position": null,
    "focus": "ETH/USD",
-   "charge": 25,
-   "thought": "Channel 1660.44 to 1681.43. Waiting for a break.",
+   "charge": 60,
+   "thought": "Channel 1660.44 to 1671.96. Waiting for a break.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -272,6 +272,12 @@
   }
  ],
  "tape": [
+  {
+   "t": "2026-12-02T17:50:00+00:00",
+   "worker": "trend",
+   "kind": "shadow",
+   "text": "TREND (shadow) would long QQQ: Trend pullback long"
+  },
   {
    "t": "2026-12-02T16:50:00+00:00",
    "worker": "turtle",
@@ -505,12 +511,6 @@
    "worker": "snapback",
    "kind": "shadow",
    "text": "SNAPBACK (shadow) would long SPY: RSI(2) oversold in uptrend"
-  },
-  {
-   "t": "2026-12-01T16:18:00+00:00",
-   "worker": "snapback",
-   "kind": "shadow",
-   "text": "SNAPBACK (shadow) would long QQQ: RSI(2) oversold in uptrend"
   }
  ],
  "regime": {
@@ -525,12 +525,12 @@
     "opening range high": 739.19,
     "opening range low": 736.77
    },
-   "fvgs": 8
+   "fvgs": 10
   },
   "crypto": {
    "symbol": "BTC/USD",
-   "bias": -3,
-   "regime": "chop",
+   "bias": -2,
+   "regime": "normal",
    "rvol": null,
    "liquidity": {
     "prior day high": 61426.24,
