@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T15:58:00+00:00",
+ "updated": "2026-12-02T16:13:00+00:00",
  "mode": "paper",
  "market_open": true,
  "halted": null,
@@ -62,8 +62,8 @@
    "pending": [],
    "position": null,
    "focus": "SPY",
-   "charge": 1,
-   "thought": "Noise area 734.05 to 743.06. Next check on the half hour.",
+   "charge": 27,
+   "thought": "Noise area 733.73 to 743.38. Next check on the half hour.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -123,13 +123,13 @@
     "GTLB"
    ],
    "symbol_count": 5,
-   "state": "charging",
+   "state": "watching",
    "open_count": 0,
    "pending": [],
    "position": null,
-   "focus": "QQQ",
-   "charge": 86,
-   "thought": "Price below VWAP 665.26. No cross yet.",
+   "focus": "JEM",
+   "charge": 56,
+   "thought": "Price above VWAP 23.75. No cross yet.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -156,13 +156,13 @@
     "GTLB"
    ],
    "symbol_count": 5,
-   "state": "watching",
+   "state": "charging",
    "open_count": 0,
    "pending": [],
    "position": null,
    "focus": "JEM",
-   "charge": 40,
-   "thought": "Uptrend. Waiting for a dip to the 9 EMA.",
+   "charge": 80,
+   "thought": "Uptrend. Price is testing the 9 EMA.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -193,9 +193,9 @@
    "open_count": 0,
    "pending": [],
    "position": null,
-   "focus": "GTLB",
-   "charge": 60,
-   "thought": "RSI(2) 39. Nothing stretched enough.",
+   "focus": "IWM",
+   "charge": 59,
+   "thought": "RSI(2) 40. Nothing stretched enough.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -222,13 +222,13 @@
     "GTLB"
    ],
    "symbol_count": 5,
-   "state": "watching",
+   "state": "charging",
    "open_count": 0,
    "pending": [],
    "position": null,
    "focus": "IWM",
-   "charge": 50,
-   "thought": "Swept the opening range high at 275.77. Waiting for a fair value gap.",
+   "charge": 85,
+   "thought": "Gap 276.44-276.45 ready. Waiting for price to tap it.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -256,9 +256,9 @@
    "open_count": 0,
    "pending": [],
    "position": null,
-   "focus": "BTC/USD",
-   "charge": 81,
-   "thought": "Channel 59158.11 to 59727.18. Waiting for a break.",
+   "focus": "ETH/USD",
+   "charge": 90,
+   "thought": "Channel 1655.00 to 1670.62. Waiting for a break.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -272,6 +272,24 @@
   }
  ],
  "tape": [
+  {
+   "t": "2026-12-02T16:04:00+00:00",
+   "worker": "trend",
+   "kind": "shadow",
+   "text": "TREND (shadow) would long JEM: Trend pullback long"
+  },
+  {
+   "t": "2026-12-02T16:01:00+00:00",
+   "worker": "trend",
+   "kind": "shadow",
+   "text": "TREND (shadow) would long SPY: Trend pullback long"
+  },
+  {
+   "t": "2026-12-02T15:59:00+00:00",
+   "worker": "vwap",
+   "kind": "shadow",
+   "text": "VWAP (shadow) would long QQQ: VWAP reclaim"
+  },
   {
    "t": "2026-12-02T15:54:00+00:00",
    "worker": "sweep",
@@ -493,31 +511,13 @@
    "worker": "trend",
    "kind": "shadow",
    "text": "TREND (shadow) would long QQQ: Trend pullback long"
-  },
-  {
-   "t": "2026-12-01T15:51:00+00:00",
-   "worker": "sweep",
-   "kind": "shadow",
-   "text": "SWEEP (shadow) would long IWM: Sweep of opening range low + FVG"
-  },
-  {
-   "t": "2026-12-01T15:32:00+00:00",
-   "worker": "vwap",
-   "kind": "shadow",
-   "text": "VWAP (shadow) would long SPY: VWAP reclaim"
-  },
-  {
-   "t": "2026-12-01T15:32:00+00:00",
-   "worker": "vwap",
-   "kind": "shadow",
-   "text": "VWAP (shadow) would long BEX: VWAP reclaim"
   }
  ],
  "regime": {
   "lead": {
    "symbol": "SPY",
-   "bias": 1,
-   "regime": "normal",
+   "bias": 3,
+   "regime": "trend",
    "rvol": 0.42,
    "liquidity": {
     "prior day high": 740.22,
@@ -525,12 +525,12 @@
     "opening range high": 739.19,
     "opening range low": 736.77
    },
-   "fvgs": 6
+   "fvgs": 8
   },
   "crypto": {
    "symbol": "BTC/USD",
-   "bias": 0,
-   "regime": "normal",
+   "bias": 1,
+   "regime": "trend",
    "rvol": null,
    "liquidity": {
     "prior day high": 61426.24,
