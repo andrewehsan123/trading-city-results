@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T21:04:00+00:00",
+ "updated": "2026-12-03T14:28:00+00:00",
  "mode": "paper",
  "market_open": false,
  "halted": null,
@@ -27,14 +27,14 @@
     "PLTR",
     "COIN"
    ],
-   "symbol_count": 52,
-   "state": "charging",
+   "symbol_count": 50,
+   "state": "watching",
    "open_count": 0,
    "pending": [],
    "position": null,
    "focus": "AAPL",
-   "charge": 90,
-   "thought": "In play (1.2x volume). Short stop at 349.46, stop-loss 352.97.",
+   "charge": 0,
+   "thought": "Waiting for the market.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -62,8 +62,8 @@
    "pending": [],
    "position": null,
    "focus": "SPY",
-   "charge": 4,
-   "thought": "Noise area 729.89 to 747.23. Next check on the half hour.",
+   "charge": 0,
+   "thought": "Waiting for the market.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -85,18 +85,16 @@
    "symbols": [
     "SPY",
     "QQQ",
-    "IWM",
-    "JEM",
-    "GTLB"
+    "IWM"
    ],
-   "symbol_count": 5,
+   "symbol_count": 3,
    "state": "watching",
    "open_count": 0,
    "pending": [],
    "position": null,
    "focus": "SPY",
    "charge": 0,
-   "thought": "Done for the day.",
+   "thought": "Waiting for the market.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -118,18 +116,16 @@
    "symbols": [
     "SPY",
     "QQQ",
-    "IWM",
-    "JEM",
-    "GTLB"
+    "IWM"
    ],
-   "symbol_count": 5,
+   "symbol_count": 3,
    "state": "watching",
    "open_count": 0,
    "pending": [],
    "position": null,
-   "focus": "QQQ",
-   "charge": 54,
-   "thought": "VWAP 666.60. Waiting for the 10:00 to 3:00 window.",
+   "focus": "SPY",
+   "charge": 0,
+   "thought": "Waiting for the market.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -151,18 +147,16 @@
    "symbols": [
     "SPY",
     "QQQ",
-    "IWM",
-    "JEM",
-    "GTLB"
+    "IWM"
    ],
-   "symbol_count": 5,
+   "symbol_count": 3,
    "state": "watching",
    "open_count": 0,
    "pending": [],
    "position": null,
    "focus": "SPY",
    "charge": 0,
-   "thought": "Too late in the day.",
+   "thought": "Waiting for the market.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -184,18 +178,16 @@
    "symbols": [
     "SPY",
     "QQQ",
-    "IWM",
-    "JEM",
-    "GTLB"
+    "IWM"
    ],
-   "symbol_count": 5,
+   "symbol_count": 3,
    "state": "watching",
    "open_count": 0,
    "pending": [],
    "position": null,
    "focus": "SPY",
    "charge": 0,
-   "thought": "Too late in the day.",
+   "thought": "Waiting for the market.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -217,18 +209,16 @@
    "symbols": [
     "SPY",
     "QQQ",
-    "IWM",
-    "JEM",
-    "GTLB"
+    "IWM"
    ],
-   "symbol_count": 5,
+   "symbol_count": 3,
    "state": "watching",
    "open_count": 0,
    "pending": [],
    "position": null,
-   "focus": "QQQ",
-   "charge": 60,
-   "thought": "Swept the opening range high at 667.21. Fair value gap formed. Waiting for the retrace.",
+   "focus": "SPY",
+   "charge": 0,
+   "thought": "Waiting for the market.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -252,13 +242,13 @@
     "ETH/USD"
    ],
    "symbol_count": 2,
-   "state": "watching",
+   "state": "charging",
    "open_count": 0,
    "pending": [],
    "position": null,
-   "focus": "BTC/USD",
-   "charge": 1,
-   "thought": "Channel 59446.80 to 59779.30. Waiting for a break.",
+   "focus": "ETH/USD",
+   "charge": 74,
+   "thought": "Channel 1524.25 to 1579.94. Waiting for a break.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -514,37 +504,22 @@
   }
  ],
  "regime": {
-  "lead": {
-   "symbol": "SPY",
-   "bias": 0,
-   "regime": "trend",
-   "rvol": 1.0,
-   "liquidity": {
-    "prior day high": 740.22,
-    "prior day low": 733.47,
-    "opening range high": 739.19,
-    "opening range low": 736.77
-   },
-   "fvgs": 6
-  },
+  "lead": null,
   "crypto": {
    "symbol": "BTC/USD",
-   "bias": -3,
-   "regime": "trend",
+   "bias": 0,
+   "regime": "normal",
    "rvol": null,
    "liquidity": {
-    "prior day high": 61426.24,
-    "prior day low": 59198.26
+    "prior day high": 60667.47,
+    "prior day low": 58726.55
    },
-   "fvgs": 6
+   "fvgs": 10
   }
  },
  "scanner": {
-  "picks": [
-   "JEM",
-   "GTLB"
-  ],
-  "note": "JEM +44.0%, GTLB +16.5%"
+  "picks": [],
+  "note": "Scanner runs at 9:35 ET on market days."
  },
  "fills": {
   "n": 8,
@@ -670,107 +645,7 @@
   },
   "verdict": "not enough trades yet (need ~40)"
  },
- "gates": {
-  "day": "2026-12-02",
-  "counts": {
-   "liquid": 779,
-   "gap": 4,
-   "gap_atr": 2,
-   "volume": 2,
-   "short_rule": 1,
-   "thin_history": 1,
-   "calm": 1,
-   "odds": 0,
-   "news": 0
-  },
-  "picked": 0,
-  "stocks": [
-   {
-    "sym": "GTLB",
-    "gap": 19.9,
-    "gap_atr": 4.08,
-    "rvol": 8.2,
-    "side": "short",
-    "level": 55.6,
-    "fail": "gap_band",
-    "aplus": {
-     "strong_close": true,
-     "big_body": true,
-     "under_25": false,
-     "jumpy": false,
-     "short": true,
-     "fades_gap": true
-    },
-    "rng_atr": 0.61,
-    "sure": false
-   },
-   {
-    "sym": "MDB",
-    "gap": -11.7,
-    "gap_atr": 2.03,
-    "rvol": 4.1,
-    "side": "short",
-    "level": 289.29,
-    "fail": "short_rule",
-    "aplus": {
-     "strong_close": true,
-     "big_body": false,
-     "under_25": false,
-     "jumpy": false,
-     "short": true,
-     "fades_gap": false
-    }
-   },
-   {
-    "sym": "ALAB",
-    "gap": -9.2,
-    "gap_atr": 0.86,
-    "rvol": 3.9,
-    "side": "long",
-    "level": 211.55,
-    "fail": "gap_atr",
-    "aplus": {
-     "strong_close": false,
-     "big_body": true,
-     "under_25": false,
-     "jumpy": true,
-     "short": false,
-     "fades_gap": true
-    }
-   },
-   {
-    "sym": "UMAC",
-    "gap": 9.7,
-    "gap_atr": 0.99,
-    "rvol": 1.3,
-    "side": "short",
-    "level": 11.8,
-    "fail": "gap_atr",
-    "aplus": {
-     "strong_close": true,
-     "big_body": true,
-     "under_25": true,
-     "jumpy": true,
-     "short": true,
-     "fades_gap": true
-    }
-   }
-  ],
-  "news_ok": false,
-  "rules": {
-   "min_price": 10,
-   "min_gap": 0.07,
-   "min_gap_atr": 1.0,
-   "min_rvol": 3.0,
-   "top_n": 10
-  },
-  "entries": {
-   "placed": 0,
-   "filled": 0,
-   "cancelled": 0,
-   "syms": {}
-  }
- },
+ "gates": null,
  "history": [
   {
    "date": "2026-11-05",
