@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-03T20:58:00+00:00",
+ "updated": "2026-12-03T21:03:00+00:00",
  "mode": "paper",
- "market_open": true,
+ "market_open": false,
  "halted": null,
  "equity": 101291.52,
  "day_pnl": 0,
@@ -508,7 +508,7 @@
    "symbol": "SPY",
    "bias": 2,
    "regime": "normal",
-   "rvol": 0.46,
+   "rvol": 1.0,
    "liquidity": {
     "prior day high": 741.24,
     "prior day low": 736.77,
@@ -519,7 +519,7 @@
   },
   "crypto": {
    "symbol": "BTC/USD",
-   "bias": -1,
+   "bias": 0,
    "regime": "chop",
    "rvol": null,
    "liquidity": {
