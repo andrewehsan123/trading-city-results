@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T19:43:00+00:00",
+ "updated": "2026-12-03T19:58:00+00:00",
  "mode": "paper",
  "market_open": true,
  "halted": null,
@@ -62,8 +62,8 @@
    "pending": [],
    "position": null,
    "focus": "SPY",
-   "charge": 21,
-   "thought": "Noise area 726.12 to 745.91. Next check on the half hour.",
+   "charge": 18,
+   "thought": "Noise area 726.06 to 745.97. Next check on the half hour.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -124,7 +124,7 @@
    "pending": [],
    "position": null,
    "focus": "QQQ",
-   "charge": 99,
+   "charge": 86,
    "thought": "Price above VWAP 670.74. No cross yet.",
    "pnl_today": 0,
    "trades_today": 0,
@@ -185,9 +185,9 @@
    "open_count": 0,
    "pending": [],
    "position": null,
-   "focus": "QQQ",
-   "charge": 65,
-   "thought": "RSI(2) 34. Nothing stretched enough.",
+   "focus": "SPY",
+   "charge": 56,
+   "thought": "RSI(2) 44. Nothing stretched enough.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -216,9 +216,9 @@
    "open_count": 0,
    "pending": [],
    "position": null,
-   "focus": "QQQ",
-   "charge": 17,
-   "thought": "Nearest liquidity: prior day high 669.41. Waiting for a sweep.",
+   "focus": "SPY",
+   "charge": 18,
+   "thought": "Nearest liquidity: prior day low 736.77. Waiting for a sweep.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -246,9 +246,9 @@
    "open_count": 0,
    "pending": [],
    "position": null,
-   "focus": "BTC/USD",
-   "charge": 48,
-   "thought": "Channel 51140.07 to 52216.28. Waiting for a break.",
+   "focus": "ETH/USD",
+   "charge": 32,
+   "thought": "Channel 1562.04 to 1583.61. Waiting for a break.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -515,7 +515,7 @@
     "opening range high": 735.5,
     "opening range low": 733
    },
-   "fvgs": 9
+   "fvgs": 11
   },
   "crypto": {
    "symbol": "BTC/USD",
@@ -526,7 +526,7 @@
     "prior day high": 60667.47,
     "prior day low": 58726.55
    },
-   "fvgs": 14
+   "fvgs": 13
   }
  },
  "scanner": {
