@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-03T14:28:00+00:00",
+ "updated": "2026-12-03T14:43:00+00:00",
  "mode": "paper",
- "market_open": false,
+ "market_open": true,
  "halted": null,
  "equity": 101291.52,
  "day_pnl": 0,
@@ -28,13 +28,13 @@
     "COIN"
    ],
    "symbol_count": 50,
-   "state": "watching",
+   "state": "charging",
    "open_count": 0,
    "pending": [],
    "position": null,
    "focus": "AAPL",
-   "charge": 0,
-   "thought": "Waiting for the market.",
+   "charge": 90,
+   "thought": "In play (1.4x volume). Short stop at 345.69, stop-loss 349.13.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -62,8 +62,8 @@
    "pending": [],
    "position": null,
    "focus": "SPY",
-   "charge": 0,
-   "thought": "Waiting for the market.",
+   "charge": 27,
+   "thought": "Noise area 730.91 to 741.08. Next check on the half hour.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -93,8 +93,8 @@
    "pending": [],
    "position": null,
    "focus": "SPY",
-   "charge": 0,
-   "thought": "Waiting for the market.",
+   "charge": 34,
+   "thought": "Building the opening range: 733.00 to 735.50.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -119,13 +119,13 @@
     "IWM"
    ],
    "symbol_count": 3,
-   "state": "watching",
+   "state": "charging",
    "open_count": 0,
    "pending": [],
    "position": null,
    "focus": "SPY",
-   "charge": 0,
-   "thought": "Waiting for the market.",
+   "charge": 74,
+   "thought": "VWAP 734.23. Waiting for the 10:00 to 3:00 window.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -156,7 +156,7 @@
    "position": null,
    "focus": "SPY",
    "charge": 0,
-   "thought": "Waiting for the market.",
+   "thought": "Letting the averages settle.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -187,7 +187,7 @@
    "position": null,
    "focus": "SPY",
    "charge": 0,
-   "thought": "Waiting for the market.",
+   "thought": "Waiting for enough data.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -216,9 +216,9 @@
    "open_count": 0,
    "pending": [],
    "position": null,
-   "focus": "SPY",
-   "charge": 0,
-   "thought": "Waiting for the market.",
+   "focus": "IWM",
+   "charge": 38,
+   "thought": "Nearest liquidity: opening range low 273.66. Waiting for a sweep.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -247,8 +247,8 @@
    "pending": [],
    "position": null,
    "focus": "ETH/USD",
-   "charge": 74,
-   "thought": "Channel 1524.25 to 1579.94. Waiting for a break.",
+   "charge": 72,
+   "thought": "Channel 1529.66 to 1584.44. Waiting for a break.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -262,6 +262,132 @@
   }
  ],
  "tape": [
+  {
+   "t": "2026-12-03T14:35:00+00:00",
+   "worker": "opener",
+   "kind": "shadow",
+   "text": "OPENER (shadow) would short UBER: Stock in play, 1.0x opening volume"
+  },
+  {
+   "t": "2026-12-03T14:35:00+00:00",
+   "worker": "opener",
+   "kind": "shadow",
+   "text": "OPENER (shadow) would short SNOW: Stock in play, 8.5x opening volume"
+  },
+  {
+   "t": "2026-12-03T14:35:00+00:00",
+   "worker": "opener",
+   "kind": "shadow",
+   "text": "OPENER (shadow) would long SMCI: Stock in play, 1.0x opening volume"
+  },
+  {
+   "t": "2026-12-03T14:35:00+00:00",
+   "worker": "opener",
+   "kind": "shadow",
+   "text": "OPENER (shadow) would long PANW: Stock in play, 5.5x opening volume"
+  },
+  {
+   "t": "2026-12-03T14:35:00+00:00",
+   "worker": "opener",
+   "kind": "shadow",
+   "text": "OPENER (shadow) would short NFLX: Stock in play, 1.2x opening volume"
+  },
+  {
+   "t": "2026-12-03T14:35:00+00:00",
+   "worker": "opener",
+   "kind": "shadow",
+   "text": "OPENER (shadow) would short MSTR: Stock in play, 3.9x opening volume"
+  },
+  {
+   "t": "2026-12-03T14:35:00+00:00",
+   "worker": "opener",
+   "kind": "shadow",
+   "text": "OPENER (shadow) would short MSFT: Stock in play, 1.6x opening volume"
+  },
+  {
+   "t": "2026-12-03T14:35:00+00:00",
+   "worker": "opener",
+   "kind": "shadow",
+   "text": "OPENER (shadow) would short MARA: Stock in play, 7.6x opening volume"
+  },
+  {
+   "t": "2026-12-03T14:35:00+00:00",
+   "worker": "opener",
+   "kind": "shadow",
+   "text": "OPENER (shadow) would long JPM: Stock in play, 1.5x opening volume"
+  },
+  {
+   "t": "2026-12-03T14:35:00+00:00",
+   "worker": "opener",
+   "kind": "shadow",
+   "text": "OPENER (shadow) would long INTC: Stock in play, 1.0x opening volume"
+  },
+  {
+   "t": "2026-12-03T14:35:00+00:00",
+   "worker": "opener",
+   "kind": "shadow",
+   "text": "OPENER (shadow) would long HOOD: Stock in play, 2.6x opening volume"
+  },
+  {
+   "t": "2026-12-03T14:35:00+00:00",
+   "worker": "opener",
+   "kind": "shadow",
+   "text": "OPENER (shadow) would long CRWD: Stock in play, 4.8x opening volume"
+  },
+  {
+   "t": "2026-12-03T14:35:00+00:00",
+   "worker": "opener",
+   "kind": "shadow",
+   "text": "OPENER (shadow) would long CRM: Stock in play, 10.5x opening volume"
+  },
+  {
+   "t": "2026-12-03T14:35:00+00:00",
+   "worker": "opener",
+   "kind": "shadow",
+   "text": "OPENER (shadow) would long COST: Stock in play, 1.1x opening volume"
+  },
+  {
+   "t": "2026-12-03T14:35:00+00:00",
+   "worker": "opener",
+   "kind": "shadow",
+   "text": "OPENER (shadow) would long COIN: Stock in play, 3.3x opening volume"
+  },
+  {
+   "t": "2026-12-03T14:35:00+00:00",
+   "worker": "opener",
+   "kind": "shadow",
+   "text": "OPENER (shadow) would long BAC: Stock in play, 1.6x opening volume"
+  },
+  {
+   "t": "2026-12-03T14:35:00+00:00",
+   "worker": "opener",
+   "kind": "shadow",
+   "text": "OPENER (shadow) would short ADBE: Stock in play, 1.3x opening volume"
+  },
+  {
+   "t": "2026-12-03T14:35:00+00:00",
+   "worker": "opener",
+   "kind": "shadow",
+   "text": "OPENER (shadow) would short AAPL: Stock in play, 1.4x opening volume"
+  },
+  {
+   "t": "2026-12-03T14:35:00+00:00",
+   "worker": "opener",
+   "kind": "shadow",
+   "text": "OPENER (shadow) would short AAL: Stock in play, 1.3x opening volume"
+  },
+  {
+   "t": "2026-12-03T14:35:07.658692+00:00",
+   "worker": "scanner",
+   "kind": "scan",
+   "text": "Stocks in play: No stocks in play today."
+  },
+  {
+   "t": "2026-12-03T14:31:06.724405+00:00",
+   "worker": "gapgo",
+   "kind": "scan",
+   "text": "GAP&GO picked 0: no gappers today"
+  },
   {
    "t": "2026-12-02T18:25:00+00:00",
    "worker": "snapback",
@@ -375,151 +501,37 @@
    "worker": "sweep",
    "kind": "shadow",
    "text": "SWEEP (shadow) would short QQQ: Sweep of opening range high + FVG"
-  },
-  {
-   "t": "2026-12-02T15:01:00+00:00",
-   "worker": "vwap",
-   "kind": "shadow",
-   "text": "VWAP (shadow) would short QQQ: VWAP rejection"
-  },
-  {
-   "t": "2026-12-02T14:54:00+00:00",
-   "worker": "orb",
-   "kind": "shadow",
-   "text": "ORB (shadow) would short GTLB: Opening range breakout down"
-  },
-  {
-   "t": "2026-12-02T14:51:00+00:00",
-   "worker": "orb",
-   "kind": "shadow",
-   "text": "ORB (shadow) would long JEM: Opening range breakout up"
-  },
-  {
-   "t": "2026-12-02T14:35:00+00:00",
-   "worker": "opener",
-   "kind": "shadow",
-   "text": "OPENER (shadow) would long XYZ: Stock in play, 1.8x opening volume"
-  },
-  {
-   "t": "2026-12-02T14:35:00+00:00",
-   "worker": "opener",
-   "kind": "shadow",
-   "text": "OPENER (shadow) would long SNOW: Stock in play, 2.0x opening volume"
-  },
-  {
-   "t": "2026-12-02T14:35:00+00:00",
-   "worker": "opener",
-   "kind": "shadow",
-   "text": "OPENER (shadow) would long PYPL: Stock in play, 1.0x opening volume"
-  },
-  {
-   "t": "2026-12-02T14:35:00+00:00",
-   "worker": "opener",
-   "kind": "shadow",
-   "text": "OPENER (shadow) would long PLTR: Stock in play, 1.1x opening volume"
-  },
-  {
-   "t": "2026-12-02T14:35:00+00:00",
-   "worker": "opener",
-   "kind": "shadow",
-   "text": "OPENER (shadow) would short NFLX: Stock in play, 1.1x opening volume"
-  },
-  {
-   "t": "2026-12-02T14:35:00+00:00",
-   "worker": "opener",
-   "kind": "shadow",
-   "text": "OPENER (shadow) would short MSFT: Stock in play, 1.0x opening volume"
-  },
-  {
-   "t": "2026-12-02T14:35:00+00:00",
-   "worker": "opener",
-   "kind": "shadow",
-   "text": "OPENER (shadow) would long META: Stock in play, 1.2x opening volume"
-  },
-  {
-   "t": "2026-12-02T14:35:00+00:00",
-   "worker": "opener",
-   "kind": "shadow",
-   "text": "OPENER (shadow) would long LLY: Stock in play, 1.7x opening volume"
-  },
-  {
-   "t": "2026-12-02T14:35:00+00:00",
-   "worker": "opener",
-   "kind": "shadow",
-   "text": "OPENER (shadow) would short DIS: Stock in play, 1.2x opening volume"
-  },
-  {
-   "t": "2026-12-02T14:35:00+00:00",
-   "worker": "opener",
-   "kind": "shadow",
-   "text": "OPENER (shadow) would long CRM: Stock in play, 1.8x opening volume"
-  },
-  {
-   "t": "2026-12-02T14:35:00+00:00",
-   "worker": "opener",
-   "kind": "shadow",
-   "text": "OPENER (shadow) would short CCL: Stock in play, 1.1x opening volume"
-  },
-  {
-   "t": "2026-12-02T14:35:00+00:00",
-   "worker": "opener",
-   "kind": "shadow",
-   "text": "OPENER (shadow) would short BAC: Stock in play, 1.0x opening volume"
-  },
-  {
-   "t": "2026-12-02T14:35:00+00:00",
-   "worker": "opener",
-   "kind": "shadow",
-   "text": "OPENER (shadow) would long BA: Stock in play, 1.4x opening volume"
-  },
-  {
-   "t": "2026-12-02T14:35:00+00:00",
-   "worker": "opener",
-   "kind": "shadow",
-   "text": "OPENER (shadow) would short AMZN: Stock in play, 1.5x opening volume"
-  },
-  {
-   "t": "2026-12-02T14:35:00+00:00",
-   "worker": "opener",
-   "kind": "shadow",
-   "text": "OPENER (shadow) would short AAPL: Stock in play, 1.2x opening volume"
-  },
-  {
-   "t": "2026-12-02T14:35:00+00:00",
-   "worker": "opener",
-   "kind": "shadow",
-   "text": "OPENER (shadow) would short AAL: Stock in play, 1.5x opening volume"
-  },
-  {
-   "t": "2026-12-02T14:35:07.553294+00:00",
-   "worker": "scanner",
-   "kind": "scan",
-   "text": "Stocks in play: JEM +44.0%, GTLB +16.5%"
-  },
-  {
-   "t": "2026-12-02T14:31:06.603174+00:00",
-   "worker": "gapgo",
-   "kind": "scan",
-   "text": "GAP&GO picked 0: no gappers today"
   }
  ],
  "regime": {
-  "lead": null,
+  "lead": {
+   "symbol": "SPY",
+   "bias": -2,
+   "regime": "trend",
+   "rvol": 0.44,
+   "liquidity": {
+    "prior day high": 741.24,
+    "prior day low": 736.77,
+    "opening range high": 735.5,
+    "opening range low": 733
+   },
+   "fvgs": 3
+  },
   "crypto": {
    "symbol": "BTC/USD",
-   "bias": 0,
-   "regime": "normal",
+   "bias": -1,
+   "regime": "chop",
    "rvol": null,
    "liquidity": {
     "prior day high": 60667.47,
     "prior day low": 58726.55
    },
-   "fvgs": 10
+   "fvgs": 12
   }
  },
  "scanner": {
   "picks": [],
-  "note": "Scanner runs at 9:35 ET on market days."
+  "note": "No stocks in play today."
  },
  "fills": {
   "n": 8,
@@ -645,7 +657,382 @@
   },
   "verdict": "not enough trades yet (need ~40)"
  },
- "gates": null,
+ "gates": {
+  "day": "2026-12-03",
+  "counts": {
+   "liquid": 754,
+   "gap": 19,
+   "gap_atr": 16,
+   "volume": 7,
+   "short_rule": 6,
+   "calm": 5,
+   "gap_band": 3,
+   "thin_history": 2,
+   "odds": 0,
+   "news": 0
+  },
+  "picked": 0,
+  "stocks": [
+   {
+    "sym": "DXCM",
+    "gap": -14.4,
+    "gap_atr": 4.39,
+    "rvol": 33.0,
+    "side": "short",
+    "level": 72.62,
+    "fail": "short_rule",
+    "aplus": {
+     "strong_close": true,
+     "big_body": false,
+     "under_25": false,
+     "jumpy": false,
+     "short": true,
+     "fades_gap": false
+    }
+   },
+   {
+    "sym": "QNT",
+    "gap": 13.1,
+    "gap_atr": 1.54,
+    "rvol": 19.8,
+    "side": "long",
+    "level": 50.72,
+    "fail": "gap_band",
+    "aplus": {
+     "strong_close": false,
+     "big_body": false,
+     "under_25": false,
+     "jumpy": true,
+     "short": false,
+     "fades_gap": false
+    },
+    "rng_atr": 0.26,
+    "sure": true
+   },
+   {
+    "sym": "LSCC",
+    "gap": 13.4,
+    "gap_atr": 1.69,
+    "rvol": 13.5,
+    "side": "long",
+    "level": 140.43,
+    "fail": "gap_band",
+    "aplus": {
+     "strong_close": true,
+     "big_body": true,
+     "under_25": false,
+     "jumpy": true,
+     "short": false,
+     "fades_gap": false
+    },
+    "rng_atr": 0.23,
+    "sure": false
+   },
+   {
+    "sym": "IONQ",
+    "gap": 7.3,
+    "gap_atr": 0.82,
+    "rvol": 8.4,
+    "side": "long",
+    "level": 32.17,
+    "fail": "gap_atr",
+    "aplus": {
+     "strong_close": false,
+     "big_body": false,
+     "under_25": false,
+     "jumpy": true,
+     "short": false,
+     "fades_gap": false
+    }
+   },
+   {
+    "sym": "NTSK",
+    "gap": 11.5,
+    "gap_atr": 1.51,
+    "rvol": 7.2,
+    "side": "long",
+    "level": 33.36,
+    "fail": "calm",
+    "aplus": {
+     "strong_close": false,
+     "big_body": false,
+     "under_25": false,
+     "jumpy": true,
+     "short": false,
+     "fades_gap": false
+    },
+    "rng_atr": 0.82,
+    "sure": false
+   },
+   {
+    "sym": "CRM",
+    "gap": -11.4,
+    "gap_atr": 2.63,
+    "rvol": 5.8,
+    "side": "long",
+    "level": 170.72,
+    "fail": "odds",
+    "aplus": {
+     "strong_close": false,
+     "big_body": false,
+     "under_25": false,
+     "jumpy": false,
+     "short": false,
+     "fades_gap": true
+    },
+    "rng_atr": 0.14,
+    "sure": false,
+    "size_x": 0.474,
+    "short_ratio": 2.76,
+    "odds": 0.6
+   },
+   {
+    "sym": "GLXY",
+    "gap": -10.5,
+    "gap_atr": 0.92,
+    "rvol": 5.5,
+    "side": "short",
+    "level": 11,
+    "fail": "gap_atr",
+    "aplus": {
+     "strong_close": true,
+     "big_body": true,
+     "under_25": true,
+     "jumpy": true,
+     "short": true,
+     "fades_gap": false
+    }
+   },
+   {
+    "sym": "CRWD",
+    "gap": 9.0,
+    "gap_atr": 1.38,
+    "rvol": 4.7,
+    "side": "long",
+    "level": 266.43,
+    "fail": "odds",
+    "aplus": {
+     "strong_close": true,
+     "big_body": true,
+     "under_25": false,
+     "jumpy": true,
+     "short": false,
+     "fades_gap": false
+    },
+    "rng_atr": 0.4,
+    "sure": false,
+    "size_x": 0.474,
+    "short_ratio": 1.7,
+    "odds": 0.64
+   },
+   {
+    "sym": "PANW",
+    "gap": 10.3,
+    "gap_atr": 1.8,
+    "rvol": 4.1,
+    "side": "long",
+    "level": 453.44,
+    "fail": "odds",
+    "aplus": {
+     "strong_close": true,
+     "big_body": true,
+     "under_25": false,
+     "jumpy": false,
+     "short": false,
+     "fades_gap": false
+    },
+    "rng_atr": 0.32,
+    "sure": false,
+    "size_x": 0.474,
+    "short_ratio": 2.21,
+    "odds": 0.64
+   },
+   {
+    "sym": "ASST",
+    "gap": -13.2,
+    "gap_atr": 1.04,
+    "rvol": 2.9,
+    "side": "short",
+    "level": 12.51,
+    "fail": "volume",
+    "aplus": {
+     "strong_close": false,
+     "big_body": false,
+     "under_25": true,
+     "jumpy": true,
+     "short": true,
+     "fades_gap": false
+    }
+   },
+   {
+    "sym": "NET",
+    "gap": 11.2,
+    "gap_atr": 1.72,
+    "rvol": 2.8,
+    "side": "long",
+    "level": 368.18,
+    "fail": "volume",
+    "aplus": {
+     "strong_close": true,
+     "big_body": true,
+     "under_25": false,
+     "jumpy": true,
+     "short": false,
+     "fades_gap": false
+    }
+   },
+   {
+    "sym": "AEO",
+    "gap": -8.3,
+    "gap_atr": 1.67,
+    "rvol": 2.7,
+    "side": "long",
+    "level": 19.86,
+    "fail": "volume",
+    "aplus": {
+     "strong_close": true,
+     "big_body": true,
+     "under_25": true,
+     "jumpy": false,
+     "short": false,
+     "fades_gap": true
+    }
+   },
+   {
+    "sym": "COIN",
+    "gap": -9.3,
+    "gap_atr": 1.37,
+    "rvol": 2.2,
+    "side": "short",
+    "level": 95.48,
+    "fail": "volume",
+    "aplus": {
+     "strong_close": false,
+     "big_body": true,
+     "under_25": false,
+     "jumpy": true,
+     "short": true,
+     "fades_gap": false
+    }
+   },
+   {
+    "sym": "ZS",
+    "gap": 10.7,
+    "gap_atr": 1.64,
+    "rvol": 2.0,
+    "side": "long",
+    "level": 296.7,
+    "fail": "volume",
+    "aplus": {
+     "strong_close": true,
+     "big_body": false,
+     "under_25": false,
+     "jumpy": true,
+     "short": false,
+     "fades_gap": false
+    }
+   },
+   {
+    "sym": "MSTR",
+    "gap": -12.8,
+    "gap_atr": 1.37,
+    "rvol": 1.9,
+    "side": "short",
+    "level": 72.02,
+    "fail": "volume",
+    "aplus": {
+     "strong_close": false,
+     "big_body": false,
+     "under_25": false,
+     "jumpy": true,
+     "short": true,
+     "fades_gap": false
+    }
+   },
+   {
+    "sym": "HRL",
+    "gap": -9.5,
+    "gap_atr": 3.14,
+    "rvol": 1.5,
+    "side": "short",
+    "level": 19.74,
+    "fail": "volume",
+    "aplus": {
+     "strong_close": true,
+     "big_body": true,
+     "under_25": true,
+     "jumpy": false,
+     "short": true,
+     "fades_gap": false
+    }
+   },
+   {
+    "sym": "CRCL",
+    "gap": -8.3,
+    "gap_atr": 1.0,
+    "rvol": 1.1,
+    "side": "short",
+    "level": 45.85,
+    "fail": "gap_atr",
+    "aplus": {
+     "strong_close": true,
+     "big_body": false,
+     "under_25": false,
+     "jumpy": true,
+     "short": true,
+     "fades_gap": false
+    }
+   },
+   {
+    "sym": "OKTA",
+    "gap": 8.9,
+    "gap_atr": 1.17,
+    "rvol": 1.1,
+    "side": "long",
+    "level": 235.45,
+    "fail": "volume",
+    "aplus": {
+     "strong_close": true,
+     "big_body": true,
+     "under_25": false,
+     "jumpy": true,
+     "short": false,
+     "fades_gap": false
+    }
+   },
+   {
+    "sym": "SAIL",
+    "gap": 7.0,
+    "gap_atr": 1.18,
+    "rvol": 0.6,
+    "side": "short",
+    "level": 24.7,
+    "fail": "volume",
+    "aplus": {
+     "strong_close": true,
+     "big_body": true,
+     "under_25": true,
+     "jumpy": true,
+     "short": true,
+     "fades_gap": true
+    }
+   }
+  ],
+  "news_ok": false,
+  "rules": {
+   "min_price": 10,
+   "min_gap": 0.07,
+   "min_gap_atr": 1.0,
+   "min_rvol": 3.0,
+   "top_n": 10
+  },
+  "entries": {
+   "placed": 0,
+   "filled": 0,
+   "cancelled": 0,
+   "syms": {}
+  }
+ },
  "history": [
   {
    "date": "2026-11-05",
