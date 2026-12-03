@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T18:59:00+00:00",
+ "updated": "2026-12-03T19:14:00+00:00",
  "mode": "paper",
  "market_open": true,
  "halted": null,
@@ -62,8 +62,8 @@
    "pending": [],
    "position": null,
    "focus": "SPY",
-   "charge": 21,
-   "thought": "Inside the noise area 727.02 to 745.00. No trade.",
+   "charge": 22,
+   "thought": "Noise area 726.33 to 745.70. Next check on the half hour.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -124,8 +124,8 @@
    "pending": [],
    "position": null,
    "focus": "QQQ",
-   "charge": 75,
-   "thought": "Lost VWAP 670.73 with the trend down. Going short.",
+   "charge": 80,
+   "thought": "Price below VWAP 670.74. No cross yet.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -185,9 +185,9 @@
    "open_count": 0,
    "pending": [],
    "position": null,
-   "focus": "SPY",
-   "charge": 93,
-   "thought": "RSI(2) 7. Nothing stretched enough.",
+   "focus": "IWM",
+   "charge": 95,
+   "thought": "RSI(2) 5. Nothing stretched enough.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -217,7 +217,7 @@
    "pending": [],
    "position": null,
    "focus": "QQQ",
-   "charge": 28,
+   "charge": 22,
    "thought": "Nearest liquidity: prior day high 669.41. Waiting for a sweep.",
    "pnl_today": 0,
    "trades_today": 0,
@@ -247,8 +247,8 @@
    "pending": [],
    "position": null,
    "focus": "ETH/USD",
-   "charge": 34,
-   "thought": "Channel 1564.99 to 1598.64. Waiting for a break.",
+   "charge": 35,
+   "thought": "Channel 1564.99 to 1591.75. Waiting for a break.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -515,18 +515,18 @@
     "opening range high": 735.5,
     "opening range low": 733
    },
-   "fvgs": 9
+   "fvgs": 10
   },
   "crypto": {
    "symbol": "BTC/USD",
    "bias": -3,
-   "regime": "chop",
+   "regime": "normal",
    "rvol": null,
    "liquidity": {
     "prior day high": 60667.47,
     "prior day low": 58726.55
    },
-   "fvgs": 14
+   "fvgs": 13
   }
  },
  "scanner": {
