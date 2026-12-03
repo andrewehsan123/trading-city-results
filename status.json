@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T14:43:00+00:00",
+ "updated": "2026-12-03T14:58:00+00:00",
  "mode": "paper",
  "market_open": true,
  "halted": null,
@@ -62,8 +62,8 @@
    "pending": [],
    "position": null,
    "focus": "SPY",
-   "charge": 27,
-   "thought": "Noise area 730.91 to 741.08. Next check on the half hour.",
+   "charge": 3,
+   "thought": "Noise area 730.63 to 741.37. Next check on the half hour.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -93,8 +93,8 @@
    "pending": [],
    "position": null,
    "focus": "SPY",
-   "charge": 34,
-   "thought": "Building the opening range: 733.00 to 735.50.",
+   "charge": 0,
+   "thought": "Done for the day.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -119,13 +119,13 @@
     "IWM"
    ],
    "symbol_count": 3,
-   "state": "charging",
+   "state": "watching",
    "open_count": 0,
    "pending": [],
    "position": null,
    "focus": "SPY",
-   "charge": 74,
-   "thought": "VWAP 734.23. Waiting for the 10:00 to 3:00 window.",
+   "charge": 0,
+   "thought": "VWAP 734.52. Waiting for the 10:00 to 3:00 window.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -155,8 +155,8 @@
    "pending": [],
    "position": null,
    "focus": "SPY",
-   "charge": 0,
-   "thought": "Letting the averages settle.",
+   "charge": 10,
+   "thought": "Fast and slow trend disagree. Waiting.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -217,8 +217,8 @@
    "pending": [],
    "position": null,
    "focus": "IWM",
-   "charge": 38,
-   "thought": "Nearest liquidity: opening range low 273.66. Waiting for a sweep.",
+   "charge": 60,
+   "thought": "Swept the opening range high at 275.22. Fair value gap formed. Waiting for the retrace.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -242,13 +242,13 @@
     "ETH/USD"
    ],
    "symbol_count": 2,
-   "state": "charging",
+   "state": "watching",
    "open_count": 0,
    "pending": [],
    "position": null,
    "focus": "ETH/USD",
-   "charge": 72,
-   "thought": "Channel 1529.66 to 1584.44. Waiting for a break.",
+   "charge": 59,
+   "thought": "Channel 1544.14 to 1584.44. Waiting for a break.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -262,6 +262,12 @@
   }
  ],
  "tape": [
+  {
+   "t": "2026-12-03T14:54:00+00:00",
+   "worker": "orb",
+   "kind": "shadow",
+   "text": "ORB (shadow) would long IWM: Opening range breakout up"
+  },
   {
    "t": "2026-12-03T14:35:00+00:00",
    "worker": "opener",
@@ -495,12 +501,6 @@
    "worker": "trend",
    "kind": "shadow",
    "text": "TREND (shadow) would long IWM: Trend pullback long"
-  },
-  {
-   "t": "2026-12-02T15:02:00+00:00",
-   "worker": "sweep",
-   "kind": "shadow",
-   "text": "SWEEP (shadow) would short QQQ: Sweep of opening range high + FVG"
   }
  ],
  "regime": {
@@ -508,7 +508,7 @@
    "symbol": "SPY",
    "bias": -2,
    "regime": "trend",
-   "rvol": 0.44,
+   "rvol": 0.38,
    "liquidity": {
     "prior day high": 741.24,
     "prior day low": 736.77,
@@ -526,7 +526,7 @@
     "prior day high": 60667.47,
     "prior day low": 58726.55
    },
-   "fvgs": 12
+   "fvgs": 8
   }
  },
  "scanner": {
