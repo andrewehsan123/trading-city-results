@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T18:28:00+00:00",
+ "updated": "2026-12-04T18:43:00+00:00",
  "mode": "paper",
  "market_open": true,
  "halted": null,
@@ -62,8 +62,8 @@
    "pending": [],
    "position": null,
    "focus": "SPY",
-   "charge": 91,
-   "thought": "Noise area 728.00 to 745.28. Next check on the half hour.",
+   "charge": 83,
+   "thought": "Noise area 727.77 to 745.52. Next check on the half hour.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -129,9 +129,9 @@
    "open_count": 0,
    "pending": [],
    "position": null,
-   "focus": "SPY",
-   "charge": 0,
-   "thought": "Price below VWAP 731.24. No cross yet.",
+   "focus": "QQQ",
+   "charge": 13,
+   "thought": "Price below VWAP 657.44. No cross yet.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -197,9 +197,9 @@
    "open_count": 0,
    "pending": [],
    "position": null,
-   "focus": "IWM",
-   "charge": 83,
-   "thought": "RSI(2) 16. Nothing stretched enough.",
+   "focus": "SOXS",
+   "charge": 88,
+   "thought": "Strong move against the hourly trend. Not fading it.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -227,13 +227,13 @@
     "SOXS"
    ],
    "symbol_count": 6,
-   "state": "charging",
+   "state": "watching",
    "open_count": 0,
    "pending": [],
    "position": null,
    "focus": "SOXL",
-   "charge": 85,
-   "thought": "Setup is ready but outside the trading windows.",
+   "charge": 33,
+   "thought": "Nearest liquidity: opening range high 40.55. Waiting for a sweep.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -257,13 +257,13 @@
     "ETH/USD"
    ],
    "symbol_count": 2,
-   "state": "charging",
+   "state": "watching",
    "open_count": 0,
    "pending": [],
    "position": null,
    "focus": "ETH/USD",
-   "charge": 74,
-   "thought": "Channel 1528.05 to 1557.09. Waiting for a break.",
+   "charge": 66,
+   "thought": "Channel 1528.05 to 1559.27. Waiting for a break.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -277,6 +277,12 @@
   }
  ],
  "tape": [
+  {
+   "t": "2026-12-04T18:34:00+00:00",
+   "worker": "snapback",
+   "kind": "shadow",
+   "text": "SNAPBACK (shadow) would long S: RSI(2) oversold in uptrend"
+  },
   {
    "t": "2026-12-04T18:15:00+00:00",
    "worker": "snapback",
@@ -510,12 +516,6 @@
    "worker": "vwap",
    "kind": "shadow",
    "text": "VWAP (shadow) would short QQQ: VWAP rejection"
-  },
-  {
-   "t": "2026-12-03T16:55:00+00:00",
-   "worker": "trend",
-   "kind": "shadow",
-   "text": "TREND (shadow) would long IWM: Trend pullback long"
   }
  ],
  "regime": {
@@ -541,7 +541,7 @@
     "prior day high": 59572.01,
     "prior day low": 50738.92
    },
-   "fvgs": 12
+   "fvgs": 11
   }
  },
  "scanner": {
