@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T14:58:00+00:00",
+ "updated": "2026-12-04T15:13:00+00:00",
  "mode": "paper",
  "market_open": true,
  "halted": null,
@@ -62,8 +62,8 @@
    "pending": [],
    "position": null,
    "focus": "SPY",
-   "charge": 70,
-   "thought": "Noise area 731.80 to 741.45. Next check on the half hour.",
+   "charge": 100,
+   "thought": "Noise area 731.80 to 741.46. Next check on the half hour.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -96,7 +96,7 @@
    "pending": [],
    "position": null,
    "focus": "S",
-   "charge": 60,
+   "charge": 68,
    "thought": "Inside the range. Watching 29.52 and 31.88.",
    "pnl_today": 0,
    "trades_today": 0,
@@ -125,13 +125,13 @@
     "SOXS"
    ],
    "symbol_count": 6,
-   "state": "charging",
+   "state": "watching",
    "open_count": 0,
    "pending": [],
    "position": null,
-   "focus": "S",
-   "charge": 99,
-   "thought": "VWAP 30.96. Waiting for the 10:00 to 3:00 window.",
+   "focus": "SPY",
+   "charge": 20,
+   "thought": "Price below VWAP 732.76. No cross yet.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -261,9 +261,9 @@
    "open_count": 0,
    "pending": [],
    "position": null,
-   "focus": "BTC/USD",
-   "charge": 41,
-   "thought": "Channel 50955.86 to 52365.37. Waiting for a break.",
+   "focus": "ETH/USD",
+   "charge": 20,
+   "thought": "Channel 1553.25 to 1594.41. Waiting for a break.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -277,6 +277,24 @@
   }
  ],
  "tape": [
+  {
+   "t": "2026-12-04T15:12:00+00:00",
+   "worker": "trend",
+   "kind": "shadow",
+   "text": "TREND (shadow) would short SOXL: Trend pullback short"
+  },
+  {
+   "t": "2026-12-04T15:08:00+00:00",
+   "worker": "trend",
+   "kind": "shadow",
+   "text": "TREND (shadow) would short QQQ: Trend pullback short"
+  },
+  {
+   "t": "2026-12-04T15:00:00+00:00",
+   "worker": "trend",
+   "kind": "shadow",
+   "text": "TREND (shadow) would long SOXS: Trend pullback long"
+  },
   {
    "t": "2026-12-04T14:36:00+00:00",
    "worker": "opener",
@@ -498,39 +516,21 @@
    "worker": "opener",
    "kind": "shadow",
    "text": "OPENER (shadow) would short NFLX: Stock in play, 1.2x opening volume"
-  },
-  {
-   "t": "2026-12-03T14:35:00+00:00",
-   "worker": "opener",
-   "kind": "shadow",
-   "text": "OPENER (shadow) would short MSTR: Stock in play, 3.9x opening volume"
-  },
-  {
-   "t": "2026-12-03T14:35:00+00:00",
-   "worker": "opener",
-   "kind": "shadow",
-   "text": "OPENER (shadow) would short MSFT: Stock in play, 1.6x opening volume"
-  },
-  {
-   "t": "2026-12-03T14:35:00+00:00",
-   "worker": "opener",
-   "kind": "shadow",
-   "text": "OPENER (shadow) would short MARA: Stock in play, 7.6x opening volume"
   }
  ],
  "regime": {
   "lead": {
    "symbol": "SPY",
-   "bias": -2,
-   "regime": "trend",
-   "rvol": 0.66,
+   "bias": -3,
+   "regime": "normal",
+   "rvol": 0.69,
    "liquidity": {
     "prior day high": 740.7,
     "prior day low": 733,
     "opening range high": 736.15,
     "opening range low": 733.19
    },
-   "fvgs": 2
+   "fvgs": 3
   },
   "crypto": {
    "symbol": "BTC/USD",
@@ -541,7 +541,7 @@
     "prior day high": 59572.01,
     "prior day low": 50738.92
    },
-   "fvgs": 10
+   "fvgs": 11
   }
  },
  "scanner": {
