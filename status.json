@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T21:04:00+00:00",
+ "updated": "2026-12-04T14:28:00+00:00",
  "mode": "paper",
  "market_open": false,
  "halted": null,
@@ -28,13 +28,13 @@
     "COIN"
    ],
    "symbol_count": 50,
-   "state": "charging",
+   "state": "watching",
    "open_count": 0,
    "pending": [],
    "position": null,
    "focus": "AAPL",
-   "charge": 90,
-   "thought": "In play (1.4x volume). Short stop at 345.69, stop-loss 349.13.",
+   "charge": 0,
+   "thought": "Waiting for the market.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -62,8 +62,8 @@
    "pending": [],
    "position": null,
    "focus": "SPY",
-   "charge": 28,
-   "thought": "Noise area 725.29 to 746.75. Next check on the half hour.",
+   "charge": 0,
+   "thought": "Waiting for the market.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -94,7 +94,7 @@
    "position": null,
    "focus": "SPY",
    "charge": 0,
-   "thought": "Done for the day.",
+   "thought": "Waiting for the market.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -125,7 +125,7 @@
    "position": null,
    "focus": "SPY",
    "charge": 0,
-   "thought": "VWAP 737.81. Waiting for the 10:00 to 3:00 window.",
+   "thought": "Waiting for the market.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -156,7 +156,7 @@
    "position": null,
    "focus": "SPY",
    "charge": 0,
-   "thought": "Too late in the day.",
+   "thought": "Waiting for the market.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -187,7 +187,7 @@
    "position": null,
    "focus": "SPY",
    "charge": 0,
-   "thought": "Too late in the day.",
+   "thought": "Waiting for the market.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -216,9 +216,9 @@
    "open_count": 0,
    "pending": [],
    "position": null,
-   "focus": "QQQ",
-   "charge": 9,
-   "thought": "Nearest liquidity: prior day high 669.41. Waiting for a sweep.",
+   "focus": "SPY",
+   "charge": 0,
+   "thought": "Waiting for the market.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -242,13 +242,13 @@
     "ETH/USD"
    ],
    "symbol_count": 2,
-   "state": "charging",
+   "state": "watching",
    "open_count": 0,
    "pending": [],
    "position": null,
    "focus": "ETH/USD",
-   "charge": 85,
-   "thought": "Channel 1563.70 to 1619.99. Waiting for a break.",
+   "charge": 61,
+   "thought": "Channel 1573.20 to 1593.92. Waiting for a break.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -504,34 +504,22 @@
   }
  ],
  "regime": {
-  "lead": {
-   "symbol": "SPY",
-   "bias": 2,
-   "regime": "normal",
-   "rvol": 1.0,
-   "liquidity": {
-    "prior day high": 741.24,
-    "prior day low": 736.77,
-    "opening range high": 735.5,
-    "opening range low": 733
-   },
-   "fvgs": 8
-  },
+  "lead": null,
   "crypto": {
    "symbol": "BTC/USD",
-   "bias": 0,
+   "bias": -1,
    "regime": "chop",
    "rvol": null,
    "liquidity": {
-    "prior day high": 60667.47,
-    "prior day low": 58726.55
+    "prior day high": 59572.01,
+    "prior day low": 50738.92
    },
-   "fvgs": 10
+   "fvgs": 12
   }
  },
  "scanner": {
   "picks": [],
-  "note": "No stocks in play today."
+  "note": "Scanner runs at 9:35 ET on market days."
  },
  "fills": {
   "n": 8,
@@ -657,382 +645,7 @@
   },
   "verdict": "not enough trades yet (need ~40)"
  },
- "gates": {
-  "day": "2026-12-03",
-  "counts": {
-   "liquid": 754,
-   "gap": 19,
-   "gap_atr": 16,
-   "volume": 7,
-   "short_rule": 6,
-   "calm": 5,
-   "gap_band": 3,
-   "thin_history": 2,
-   "odds": 0,
-   "news": 0
-  },
-  "picked": 0,
-  "stocks": [
-   {
-    "sym": "DXCM",
-    "gap": -14.4,
-    "gap_atr": 4.39,
-    "rvol": 33.0,
-    "side": "short",
-    "level": 72.62,
-    "fail": "short_rule",
-    "aplus": {
-     "strong_close": true,
-     "big_body": false,
-     "under_25": false,
-     "jumpy": false,
-     "short": true,
-     "fades_gap": false
-    }
-   },
-   {
-    "sym": "QNT",
-    "gap": 13.1,
-    "gap_atr": 1.54,
-    "rvol": 19.8,
-    "side": "long",
-    "level": 50.72,
-    "fail": "gap_band",
-    "aplus": {
-     "strong_close": false,
-     "big_body": false,
-     "under_25": false,
-     "jumpy": true,
-     "short": false,
-     "fades_gap": false
-    },
-    "rng_atr": 0.26,
-    "sure": true
-   },
-   {
-    "sym": "LSCC",
-    "gap": 13.4,
-    "gap_atr": 1.69,
-    "rvol": 13.5,
-    "side": "long",
-    "level": 140.43,
-    "fail": "gap_band",
-    "aplus": {
-     "strong_close": true,
-     "big_body": true,
-     "under_25": false,
-     "jumpy": true,
-     "short": false,
-     "fades_gap": false
-    },
-    "rng_atr": 0.23,
-    "sure": false
-   },
-   {
-    "sym": "IONQ",
-    "gap": 7.3,
-    "gap_atr": 0.82,
-    "rvol": 8.4,
-    "side": "long",
-    "level": 32.17,
-    "fail": "gap_atr",
-    "aplus": {
-     "strong_close": false,
-     "big_body": false,
-     "under_25": false,
-     "jumpy": true,
-     "short": false,
-     "fades_gap": false
-    }
-   },
-   {
-    "sym": "NTSK",
-    "gap": 11.5,
-    "gap_atr": 1.51,
-    "rvol": 7.2,
-    "side": "long",
-    "level": 33.36,
-    "fail": "calm",
-    "aplus": {
-     "strong_close": false,
-     "big_body": false,
-     "under_25": false,
-     "jumpy": true,
-     "short": false,
-     "fades_gap": false
-    },
-    "rng_atr": 0.82,
-    "sure": false
-   },
-   {
-    "sym": "CRM",
-    "gap": -11.4,
-    "gap_atr": 2.63,
-    "rvol": 5.8,
-    "side": "long",
-    "level": 170.72,
-    "fail": "odds",
-    "aplus": {
-     "strong_close": false,
-     "big_body": false,
-     "under_25": false,
-     "jumpy": false,
-     "short": false,
-     "fades_gap": true
-    },
-    "rng_atr": 0.14,
-    "sure": false,
-    "size_x": 0.474,
-    "short_ratio": 2.76,
-    "odds": 0.6
-   },
-   {
-    "sym": "GLXY",
-    "gap": -10.5,
-    "gap_atr": 0.92,
-    "rvol": 5.5,
-    "side": "short",
-    "level": 11,
-    "fail": "gap_atr",
-    "aplus": {
-     "strong_close": true,
-     "big_body": true,
-     "under_25": true,
-     "jumpy": true,
-     "short": true,
-     "fades_gap": false
-    }
-   },
-   {
-    "sym": "CRWD",
-    "gap": 9.0,
-    "gap_atr": 1.38,
-    "rvol": 4.7,
-    "side": "long",
-    "level": 266.43,
-    "fail": "odds",
-    "aplus": {
-     "strong_close": true,
-     "big_body": true,
-     "under_25": false,
-     "jumpy": true,
-     "short": false,
-     "fades_gap": false
-    },
-    "rng_atr": 0.4,
-    "sure": false,
-    "size_x": 0.474,
-    "short_ratio": 1.7,
-    "odds": 0.64
-   },
-   {
-    "sym": "PANW",
-    "gap": 10.3,
-    "gap_atr": 1.8,
-    "rvol": 4.1,
-    "side": "long",
-    "level": 453.44,
-    "fail": "odds",
-    "aplus": {
-     "strong_close": true,
-     "big_body": true,
-     "under_25": false,
-     "jumpy": false,
-     "short": false,
-     "fades_gap": false
-    },
-    "rng_atr": 0.32,
-    "sure": false,
-    "size_x": 0.474,
-    "short_ratio": 2.21,
-    "odds": 0.64
-   },
-   {
-    "sym": "ASST",
-    "gap": -13.2,
-    "gap_atr": 1.04,
-    "rvol": 2.9,
-    "side": "short",
-    "level": 12.51,
-    "fail": "volume",
-    "aplus": {
-     "strong_close": false,
-     "big_body": false,
-     "under_25": true,
-     "jumpy": true,
-     "short": true,
-     "fades_gap": false
-    }
-   },
-   {
-    "sym": "NET",
-    "gap": 11.2,
-    "gap_atr": 1.72,
-    "rvol": 2.8,
-    "side": "long",
-    "level": 368.18,
-    "fail": "volume",
-    "aplus": {
-     "strong_close": true,
-     "big_body": true,
-     "under_25": false,
-     "jumpy": true,
-     "short": false,
-     "fades_gap": false
-    }
-   },
-   {
-    "sym": "AEO",
-    "gap": -8.3,
-    "gap_atr": 1.67,
-    "rvol": 2.7,
-    "side": "long",
-    "level": 19.86,
-    "fail": "volume",
-    "aplus": {
-     "strong_close": true,
-     "big_body": true,
-     "under_25": true,
-     "jumpy": false,
-     "short": false,
-     "fades_gap": true
-    }
-   },
-   {
-    "sym": "COIN",
-    "gap": -9.3,
-    "gap_atr": 1.37,
-    "rvol": 2.2,
-    "side": "short",
-    "level": 95.48,
-    "fail": "volume",
-    "aplus": {
-     "strong_close": false,
-     "big_body": true,
-     "under_25": false,
-     "jumpy": true,
-     "short": true,
-     "fades_gap": false
-    }
-   },
-   {
-    "sym": "ZS",
-    "gap": 10.7,
-    "gap_atr": 1.64,
-    "rvol": 2.0,
-    "side": "long",
-    "level": 296.7,
-    "fail": "volume",
-    "aplus": {
-     "strong_close": true,
-     "big_body": false,
-     "under_25": false,
-     "jumpy": true,
-     "short": false,
-     "fades_gap": false
-    }
-   },
-   {
-    "sym": "MSTR",
-    "gap": -12.8,
-    "gap_atr": 1.37,
-    "rvol": 1.9,
-    "side": "short",
-    "level": 72.02,
-    "fail": "volume",
-    "aplus": {
-     "strong_close": false,
-     "big_body": false,
-     "under_25": false,
-     "jumpy": true,
-     "short": true,
-     "fades_gap": false
-    }
-   },
-   {
-    "sym": "HRL",
-    "gap": -9.5,
-    "gap_atr": 3.14,
-    "rvol": 1.5,
-    "side": "short",
-    "level": 19.74,
-    "fail": "volume",
-    "aplus": {
-     "strong_close": true,
-     "big_body": true,
-     "under_25": true,
-     "jumpy": false,
-     "short": true,
-     "fades_gap": false
-    }
-   },
-   {
-    "sym": "CRCL",
-    "gap": -8.3,
-    "gap_atr": 1.0,
-    "rvol": 1.1,
-    "side": "short",
-    "level": 45.85,
-    "fail": "gap_atr",
-    "aplus": {
-     "strong_close": true,
-     "big_body": false,
-     "under_25": false,
-     "jumpy": true,
-     "short": true,
-     "fades_gap": false
-    }
-   },
-   {
-    "sym": "OKTA",
-    "gap": 8.9,
-    "gap_atr": 1.17,
-    "rvol": 1.1,
-    "side": "long",
-    "level": 235.45,
-    "fail": "volume",
-    "aplus": {
-     "strong_close": true,
-     "big_body": true,
-     "under_25": false,
-     "jumpy": true,
-     "short": false,
-     "fades_gap": false
-    }
-   },
-   {
-    "sym": "SAIL",
-    "gap": 7.0,
-    "gap_atr": 1.18,
-    "rvol": 0.6,
-    "side": "short",
-    "level": 24.7,
-    "fail": "volume",
-    "aplus": {
-     "strong_close": true,
-     "big_body": true,
-     "under_25": true,
-     "jumpy": true,
-     "short": true,
-     "fades_gap": true
-    }
-   }
-  ],
-  "news_ok": false,
-  "rules": {
-   "min_price": 10,
-   "min_gap": 0.07,
-   "min_gap_atr": 1.0,
-   "min_rvol": 3.0,
-   "top_n": 10
-  },
-  "entries": {
-   "placed": 0,
-   "filled": 0,
-   "cancelled": 0,
-   "syms": {}
-  }
- },
+ "gates": null,
  "history": [
   {
    "date": "2026-11-05",
