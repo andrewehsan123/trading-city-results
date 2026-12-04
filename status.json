@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T20:43:00+00:00",
+ "updated": "2026-12-04T20:58:00+00:00",
  "mode": "paper",
  "market_open": true,
  "halted": null,
@@ -62,8 +62,8 @@
    "pending": [],
    "position": null,
    "focus": "SPY",
-   "charge": 87,
-   "thought": "Noise area 726.50 to 746.79. Next check on the half hour.",
+   "charge": 75,
+   "thought": "Noise area 726.17 to 747.12. Next check on the half hour.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -130,8 +130,8 @@
    "pending": [],
    "position": null,
    "focus": "SPY",
-   "charge": 0,
-   "thought": "VWAP 729.90. Waiting for the 10:00 to 3:00 window.",
+   "charge": 17,
+   "thought": "VWAP 729.66. Waiting for the 10:00 to 3:00 window.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -231,9 +231,9 @@
    "open_count": 0,
    "pending": [],
    "position": null,
-   "focus": "SOXL",
-   "charge": 28,
-   "thought": "Nearest liquidity: opening range low 38.80. Waiting for a sweep.",
+   "focus": "S",
+   "charge": 50,
+   "thought": "Swept the opening range high at 31.88. Waiting for a fair value gap.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -257,13 +257,13 @@
     "ETH/USD"
    ],
    "symbol_count": 2,
-   "state": "watching",
+   "state": "charging",
    "open_count": 0,
    "pending": [],
    "position": null,
    "focus": "BTC/USD",
-   "charge": 36,
-   "thought": "Channel 47411.24 to 49143.85. Waiting for a break.",
+   "charge": 88,
+   "thought": "Channel 47411.24 to 48862.79. Waiting for a break.",
    "pnl_today": 0,
    "trades_today": 0,
    "wins_today": 0,
@@ -521,27 +521,27 @@
  "regime": {
   "lead": {
    "symbol": "SPY",
-   "bias": -3,
-   "regime": "chop",
-   "rvol": 0.72,
+   "bias": -1,
+   "regime": "trend",
+   "rvol": 0.75,
    "liquidity": {
     "prior day high": 740.7,
     "prior day low": 733,
     "opening range high": 736.15,
     "opening range low": 733.19
    },
-   "fvgs": 8
+   "fvgs": 7
   },
   "crypto": {
    "symbol": "BTC/USD",
-   "bias": -3,
-   "regime": "chop",
+   "bias": -2,
+   "regime": "normal",
    "rvol": null,
    "liquidity": {
     "prior day high": 59572.01,
     "prior day low": 50738.92
    },
-   "fvgs": 15
+   "fvgs": 17
   }
  },
  "scanner": {
